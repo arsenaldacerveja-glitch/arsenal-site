@@ -1,7 +1,7 @@
 // Horários das lojas (fuso de São Paulo). Gerado da prévia por scripts/portar-previa.py.
 const H = {
   gs: {0:[10,19],3:[10,19],4:[10,19],5:[10,23],6:[10,24]},
-  vg: {0:[10,22],1:[10,22],2:[10,22],3:[10,22],4:[10,22],5:[10,23],6:[10,24]}
+  vg: {0:[10,22],1:[10,19],2:[10,22],3:[10,22],4:[10,22],5:[10,23],6:[10,24]}
 };
 const DIAS = ['dom','seg','ter','qua','qui','sex','sáb'];
 function agoraSP(){
