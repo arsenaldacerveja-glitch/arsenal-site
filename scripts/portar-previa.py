@@ -16,7 +16,8 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 doc = (PREVIA / 'index.html').read_text(encoding='utf-8')
 
 ROTAS = {'inicio': '/', 'degustacao': '/degustacao', 'kits': '/kits',
-         'cervejas-de-monte-verde': '/cervejas-de-monte-verde', 'cardapio': '/cardapio', 'eventos': '/o-que-fazer-em-monte-verde'}
+         'cervejas-de-monte-verde': '/cervejas-de-monte-verde', 'cardapio': '/cardapio', 'eventos': '/o-que-fazer-em-monte-verde',
+         'nossa-historia': '/nossa-historia'}
 
 def entre(s, ini, fim, inclui_fim=False):
     a = s.index(ini); b = s.index(fim, a)
@@ -133,4 +134,5 @@ def og(origem, nome, foco=0.4):
     im.resize((1200, 630), Image.LANCZOS).save(RAIZ / 'public' / 'og' / nome, quality=85)
 og('hero.jpg', 'og-home.jpg', 0.30); og('r6.jpg', 'og-degustacao.jpg', 0.5); og('kit-caixas.jpg', 'og-kits.jpg')
 og('cardapio-capa.jpg', 'og-cardapio.jpg'); og('fritz-linha.jpg', 'og-cervejas.jpg')
+og('h-2018-salao.jpg', 'og-historia.jpg', 0.5)
 print({k: len(x) for k, x in faqs.items()}, 'fotos:', len(list(dest.iterdir())))
