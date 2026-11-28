@@ -1,9 +1,9 @@
-// Medição do site: Pixel da Meta, GA4 e Google Ads.
+// Medição do site: Pixel da Meta, GA4, Google Ads e Google Tag Manager.
 // Só é incluído nas páginas quando há algum ID em src/data/medicao.json, e só carrega
 // os scripts de terceiros depois que o visitante aceita (LGPD). Não é gerado da prévia.
 (function () {
   var cfg = window.MEDICAO || {};
-  if (!cfg.metaPixelId && !cfg.ga4Id && !cfg.googleAdsId) return;
+  if (!cfg.metaPixelId && !cfg.ga4Id && !cfg.googleAdsId && !cfg.gtmId) return;
   var CHAVE = 'arsenal-medicao', ligado = false;
   function le() { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } }
   function grava(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }
@@ -16,6 +16,8 @@
     if (!ligado) return;
     params = params || {};
     if (window.gtag) window.gtag('event', nome, params);
+    // Para o Tag Manager: o mesmo evento como evento de dataLayer, para servir de acionador.
+    if (cfg.gtmId) { var ev = { event: nome }; for (var k in params) ev[k] = params[k]; window.dataLayer.push(ev); }
     if (window.fbq) {
       if (meta) window.fbq('track', meta, params);
       else window.fbq('trackCustom', nome, params);
@@ -37,6 +39,11 @@
       window.gtag('js', new Date());
       if (cfg.ga4Id) window.gtag('config', cfg.ga4Id);
       if (cfg.googleAdsId) window.gtag('config', cfg.googleAdsId);
+    }
+    if (cfg.gtmId) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(cfg.gtmId); document.head.appendChild(g);
     }
     if (PAGINAS[caminho]) evento('ver_pagina_oferta', 'ViewContent', { content_name: PAGINAS[caminho] });
   }

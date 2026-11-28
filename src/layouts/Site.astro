@@ -29,7 +29,7 @@ interface Props {
 
 const { title, description, path, vista, corpo, ogImage = '/og/og-home.jpg', noindex = false } = Astro.props;
 // Medição só entra no HTML quando há algum ID preenchido em src/data/medicao.json.
-const temMedicao = Boolean(medicao.metaPixelId || medicao.ga4Id || medicao.googleAdsId);
+const temMedicao = Boolean(medicao.metaPixelId || medicao.ga4Id || medicao.googleAdsId || medicao.gtmId);
 const SITE = 'https://arsenaldacerveja.com';
 
 /**
