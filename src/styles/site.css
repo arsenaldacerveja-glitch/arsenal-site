@@ -391,6 +391,14 @@ h1 .rotulo{display:block;line-height:1.4;letter-spacing:.12em}
 .esteira--viva{overflow:hidden;touch-action:pan-y;-webkit-user-select:none;user-select:none}
 .esteira--viva .esteira__trilho>*{will-change:transform}
 .esteira img{-webkit-touch-callout:none;pointer-events:none}
+/* avaliações do Google na esteira (textos copiados das avaliações públicas, primeiro nome e inicial) */
+.avaliacoes .head{margin-bottom:30px}
+.avaliacoes .esteira{margin-bottom:28px}
+.depo{flex:0 0 auto;width:clamp(260px,78vw,340px);display:flex;flex-direction:column;gap:14px;background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:22px 20px}
+.depo .estrelas{align-self:flex-start;background:var(--verde);color:var(--ambar);padding:5px 9px 6px;border-radius:999px;font-size:.75rem;letter-spacing:.22em}
+.depo blockquote{margin:0;line-height:1.5;color:var(--preto)}
+.depo__quem{margin-top:auto;font-size:.875rem;color:var(--creme-70)}
+.depo__quem b{color:var(--preto);font-weight:600}
 .garrafa{flex:0 0 auto;width:clamp(150px,44vw,210px)}
 .garrafa img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px;background:var(--verde-esc);-webkit-user-drag:none;user-select:none}
 .garrafa b{display:block;font-family:var(--titulo);font-stretch:50%;font-variation-settings:'wdth' 50;font-weight:800;font-size:1.3125rem;line-height:1.05;color:var(--preto);margin-top:10px}
