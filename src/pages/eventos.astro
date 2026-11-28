@@ -1,7 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
 import corpo from '../partials/eventos.html?raw';
-import faq from '../partials/eventos-faq.html?raw';
 ---
 
 <Site
@@ -9,7 +8,5 @@ import faq from '../partials/eventos-faq.html?raw';
   description="Próximos eventos de Monte Verde com data: Natal nas Montanhas, Pedal nas Montanhas e Pedal Luz. Datas divulgadas pelos organizadores, atualizadas pelo Arsenal da Cerveja."
   path="/eventos"
   vista="eventos"
-  faq={faq}
->
-  <Fragment set:html={corpo} />
-</Site>
+  corpo={corpo}
+/>

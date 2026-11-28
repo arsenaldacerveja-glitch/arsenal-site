@@ -1,9 +1,59 @@
+<header class="hdr">
+  <div class="container hdr__in">
+    <a class="marca" href="/"><img src="/img/selo-p.png" alt="Arsenal da Cerveja"><b>Arsenal <span>da</span> Cerveja</b></a>
+    <span class="pill"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></span>
+    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Páginas do site" hidden>
+    <div class="container">
+      <a href="/">Início</a>
+      <a href="/degustacao">Régua de degustação</a>
+      <a href="/kits">Kits e presentes</a>
+      <a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a>
+      <a href="/cardapio">Cardápio de queijos e embutidos</a>
+      <a href="/eventos">Calendário de eventos</a>
+      <a href="#lojas" data-rola="#lojas">Lojas e como chegar</a>
+      <div class="menu__horarios">
+        <p class="rotulo">Horários das lojas</p>
+        <div class="horarios">
+          <div class="horario">
+            <h3 class="cond">Galeria Suíça</h3>
+            <p class="horario__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
+            <ul>
+              <li class="fechada" data-dias="1 2"><span>Seg e ter</span><b>fechada</b></li>
+              <li data-dias="3 4"><span>Qua e qui</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+            </ul>
+          </div>
+          <div class="horario">
+            <h3 class="cond">Vila Germânica</h3>
+            <p class="horario__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
+            <ul>
+              <li data-dias="1 2 3 4"><span>Seg a qui</span><b>10h às 22h</b></li>
+              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Domingo</span><b>10h às 22h</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <a class="menu__zap" href="https://wa.me/553538860004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/></svg><span>WhatsApp</span><b>(35) 3886-0004</b></a>
+    </div>
+  </nav>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><g id="arau"><path d="M-1.8,3 L-1.2,-41 L1.2,-41 L1.8,3Z"/><path d="M-21.5,-45 Q-10,-35.5 0,-35 Q10,-35.5 21.5,-45 Q10,-41 0,-41 Q-10,-41 -21.5,-45Z"/><circle cx="-17.6" cy="-46.4" r="5"/><circle cx="-9" cy="-48.4" r="5.4"/><circle cx="0" cy="-49.2" r="5.6"/><circle cx="9" cy="-48.4" r="5.4"/><circle cx="17.6" cy="-46.4" r="5"/><path d="M-14.5,-32.5 Q-7,-26 0,-25.6 Q7,-26 14.5,-32.5 Q7,-29.6 0,-29.6 Q-7,-29.6 -14.5,-32.5Z"/><circle cx="-11.6" cy="-33.8" r="3.9"/><circle cx="-4" cy="-35" r="4.1"/><circle cx="4" cy="-35" r="4.1"/><circle cx="11.6" cy="-33.8" r="3.9"/><path d="M-9,-21.6 Q0,-15.6 9,-21.6 Q0,-18.8 -9,-21.6Z"/><circle cx="-6.6" cy="-22.8" r="3"/><circle cx="0" cy="-23.6" r="3.2"/><circle cx="6.6" cy="-22.8" r="3"/></g></defs></svg>
+<main>
+
+<!-- ================= INÍCIO ================= -->
 <div data-vista="inicio">
   <section class="hero">
     <div class="hero__midia">
       <img class="hero__foto" src="/img/hero.jpg" alt="Neon Arsenal da Cerveja sobre as torneiras de chopp">
-      <div class="serra hero__serra" style="--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><path d="M0,76 L140,50 Q170,44 200,52 L300,78 L430,40 Q460,32 490,42 L600,74 L720,48 Q750,42 780,50 L880,80 L1010,44 Q1040,36 1070,46 L1180,76 L1300,54 Q1330,48 1360,56 L1440,72 L1440,120 L0,120 Z" fill="var(--creme)" opacity=".6"/><g fill="var(--creme)"><use href="#arau" transform="translate(452,102.1) scale(0.6)"/><use href="#arau" transform="translate(500,103.6) scale(0.86)"/><use href="#arau" transform="translate(905,94.7) scale(0.9)"/><use href="#arau" transform="translate(952,100.3) scale(0.6)"/><use href="#arau" transform="translate(1000,104.2) scale(0.74)"/></g><path d="M0,100 C100,96 180,80 280,84 C380,88 430,104 530,100 C630,96 690,80 790,82 C890,84 950,104 1050,102 C1150,100 1210,84 1310,84 C1370,84 1410,92 1440,96 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
-      <p class="hero__desde"><span>Desde</span><b>2013</b></p>
+      <div class="serra hero__serra" style="background:transparent;--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--creme)" opacity="0.55"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
+      <p class="hero__desde" role="img" aria-label="Desde 2013"><svg viewBox="0 0 100 120" aria-hidden="true" focusable="false"><defs><mask id="selo-furos"><rect width="100" height="120" fill="#fff"/><g fill="#000"><circle cx="0.0" cy="0.0" r="3.6"/><circle cx="0.0" cy="120.0" r="3.6"/><circle cx="10.0" cy="0.0" r="3.6"/><circle cx="10.0" cy="120.0" r="3.6"/><circle cx="20.0" cy="0.0" r="3.6"/><circle cx="20.0" cy="120.0" r="3.6"/><circle cx="30.0" cy="0.0" r="3.6"/><circle cx="30.0" cy="120.0" r="3.6"/><circle cx="40.0" cy="0.0" r="3.6"/><circle cx="40.0" cy="120.0" r="3.6"/><circle cx="50.0" cy="0.0" r="3.6"/><circle cx="50.0" cy="120.0" r="3.6"/><circle cx="60.0" cy="0.0" r="3.6"/><circle cx="60.0" cy="120.0" r="3.6"/><circle cx="70.0" cy="0.0" r="3.6"/><circle cx="70.0" cy="120.0" r="3.6"/><circle cx="80.0" cy="0.0" r="3.6"/><circle cx="80.0" cy="120.0" r="3.6"/><circle cx="90.0" cy="0.0" r="3.6"/><circle cx="90.0" cy="120.0" r="3.6"/><circle cx="100.0" cy="0.0" r="3.6"/><circle cx="100.0" cy="120.0" r="3.6"/><circle cx="0.0" cy="10.0" r="3.6"/><circle cx="100.0" cy="10.0" r="3.6"/><circle cx="0.0" cy="20.0" r="3.6"/><circle cx="100.0" cy="20.0" r="3.6"/><circle cx="0.0" cy="30.0" r="3.6"/><circle cx="100.0" cy="30.0" r="3.6"/><circle cx="0.0" cy="40.0" r="3.6"/><circle cx="100.0" cy="40.0" r="3.6"/><circle cx="0.0" cy="50.0" r="3.6"/><circle cx="100.0" cy="50.0" r="3.6"/><circle cx="0.0" cy="60.0" r="3.6"/><circle cx="100.0" cy="60.0" r="3.6"/><circle cx="0.0" cy="70.0" r="3.6"/><circle cx="100.0" cy="70.0" r="3.6"/><circle cx="0.0" cy="80.0" r="3.6"/><circle cx="100.0" cy="80.0" r="3.6"/><circle cx="0.0" cy="90.0" r="3.6"/><circle cx="100.0" cy="90.0" r="3.6"/><circle cx="0.0" cy="100.0" r="3.6"/><circle cx="100.0" cy="100.0" r="3.6"/><circle cx="0.0" cy="110.0" r="3.6"/><circle cx="100.0" cy="110.0" r="3.6"/></g></mask></defs><rect width="100" height="120" fill="var(--ambar)" mask="url(#selo-furos)"/><rect x="9.5" y="9.5" width="81" height="101" fill="none" stroke="var(--verde)" stroke-width="1.7"/><rect x="13.2" y="13.2" width="73.6" height="93.6" fill="none" stroke="var(--verde)" stroke-width=".7"/><text class="selo__desde" x="51.3" y="39.5">DESDE</text><text class="selo__ano" x="50" y="78">2013</text><text class="selo__estrelas" x="50.8" y="96.5">★★★★★</text></svg></p>
     </div>
     <div class="container hero__conteudo">
       <p class="avaliacao"><span class="estrelas" aria-hidden="true">★★★★★</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener"><b>4,8</b> no Google · mais de 900 avaliações</a></p>
@@ -22,7 +72,7 @@
     </div>
   </section>
 
-  <div class="serra" style="background:var(--creme);--m:var(--verde)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g transform="translate(220,0)"><path d="M-700,120 L-700,93 C-560,90 -430,95 -300,92 C-180,89 -60,94 60,91 C140,89 210,92 270,90 C295.0,89 310.0,64 348.0,47 C378.0,33 428.0,25 460.0,29 L475.0,36 L487.0,68 L498.0,42 C522.0,31 572.0,33 604.0,46 C642.0,60 672.0,82 730.0,90 C758.0,87 786.0,93 810,90 C845.0,89 860.0,54 914.0,35 C964.0,17 1118.0,13 1182.0,33 C1242.0,52 1265.0,88 1310.0,90 C1343.2,87 1376.5,93 1405,90 C1440.0,89 1468.0,78 1504.0,68 C1534.0,60 1558.0,42 1584.0,25 C1596.0,17 1610.0,12 1620.0,12 C1632.0,13 1642.0,22 1654.0,36 C1668.0,52 1690.0,58 1718.0,63 C1754.0,70 1785.0,88 1835.0,90 C1871.8,87 1908.5,93 1940,90 C1968.0,89 1988.0,72 2008.0,54 C2016.0,46 2026.0,41 2040.0,40 C2100.0,36 2240.0,33 2308.0,35 C2326.0,36 2336.0,42 2344.0,52 C2360.0,74 2380.0,88 2420.0,90 C2434.0,87 2448.0,93 2460,90 C2498.0,89 2530.0,64 2574.0,42 C2600.0,28 2632.0,18 2662.0,20 C2694.0,22 2716.0,36 2748.0,38 C2774.0,39 2798.0,16 2834.0,11 C2872.0,8 2906.0,34 2942.0,54 C2980.0,74 3012.0,88 3060.0,90 C3160,92 3260,88 3380,91 C3520,94 3640,90 3800,93 L3800,120 Z" fill="var(--verde)" opacity="0.38"/></g><text x="720" y="81" fill="var(--verde)">PEDRA PARTIDA</text><g fill="var(--verde)"><use href="#arau" transform="translate(70,95.2) scale(0.6)"/><use href="#arau" transform="translate(124,92.6) scale(0.92)"/><use href="#arau" transform="translate(300,89.4) scale(0.7)"/><use href="#arau" transform="translate(392,92.2) scale(0.56)"/><use href="#arau" transform="translate(440,94.6) scale(0.98)"/><use href="#arau" transform="translate(492,97.5) scale(0.7)"/><use href="#arau" transform="translate(968,91.8) scale(0.84)"/><use href="#arau" transform="translate(1022,91.5) scale(0.52)"/><use href="#arau" transform="translate(1196,98.1) scale(0.9)"/><use href="#arau" transform="translate(1252,100.3) scale(0.6)"/><use href="#arau" transform="translate(1370,99.2) scale(0.78)"/></g><path d="M0,96 C110,90 210,84 330,87 C450,90 540,100 660,100 C780,100 850,92 960,89 C1080,86 1170,96 1280,98 C1350,99 1400,94 1440,92 L1440,120 L0,120 Z" fill="var(--verde)"/></svg></div>
+  <div class="serra" style="background:var(--creme);--m:var(--verde)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--verde)" opacity="0.36"><path d="M0,86 C140,74 270,62 410,68 C540,74 620,90 750,86 C880,82 990,60 1130,62 C1260,64 1360,78 1440,84 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(330,68.4) scale(0.5)"/><use href="#arau" transform="translate(545,79.8) scale(0.45)"/><use href="#arau" transform="translate(582,82.9) scale(0.54)"/><use href="#arau" transform="translate(868,80.2) scale(0.5)"/><use href="#arau" transform="translate(906,76.7) scale(0.42)"/><use href="#arau" transform="translate(1140,64.2) scale(0.48)"/><use href="#arau" transform="translate(1182,65.5) scale(0.54)"/></g><g fill="var(--verde)"><use href="#arau" transform="translate(118,92.9) scale(0.8)"/><use href="#arau" transform="translate(176,90.6) scale(1.1)"/><use href="#arau" transform="translate(240,89.3) scale(0.7)"/><use href="#arau" transform="translate(418,93.5) scale(1.0)"/><use href="#arau" transform="translate(476,96.6) scale(0.72)"/><use href="#arau" transform="translate(642,102.9) scale(0.85)"/><use href="#arau" transform="translate(704,102.6) scale(1.2)"/><use href="#arau" transform="translate(766,100.9) scale(0.78)"/><use href="#arau" transform="translate(982,91.6) scale(1.05)"/><use href="#arau" transform="translate(1042,91.8) scale(0.7)"/><use href="#arau" transform="translate(1252,100.3) scale(0.9)"/><use href="#arau" transform="translate(1312,101.1) scale(1.15)"/><use href="#arau" transform="translate(1374,99.0) scale(0.75)"/></g><path d="M0,96 C110,90 210,84 330,87 C450,90 540,100 660,100 C780,100 850,92 960,89 C1080,86 1170,96 1280,98 C1350,99 1400,94 1440,92 L1440,120 L0,120 Z" fill="var(--verde)"/></svg></div>
   <section class="regua" id="regua">
     <div class="container">
       <div>
@@ -67,7 +117,7 @@
       </div>
     </div>
   </section>
-  <div class="serra" style="background:var(--verde);--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g transform="translate(-340,0)"><path d="M-700,120 L-700,93 C-560,90 -430,95 -300,92 C-180,89 -60,94 60,91 C140,89 210,92 270,90 C295.0,89 310.0,64 348.0,47 C378.0,33 428.0,25 460.0,29 L475.0,36 L487.0,68 L498.0,42 C522.0,31 572.0,33 604.0,46 C642.0,60 672.0,82 730.0,90 C758.0,87 786.0,93 810,90 C845.0,89 860.0,54 914.0,35 C964.0,17 1118.0,13 1182.0,33 C1242.0,52 1265.0,88 1310.0,90 C1343.2,87 1376.5,93 1405,90 C1440.0,89 1468.0,78 1504.0,68 C1534.0,60 1558.0,42 1584.0,25 C1596.0,17 1610.0,12 1620.0,12 C1632.0,13 1642.0,22 1654.0,36 C1668.0,52 1690.0,58 1718.0,63 C1754.0,70 1785.0,88 1835.0,90 C1871.8,87 1908.5,93 1940,90 C1968.0,89 1988.0,72 2008.0,54 C2016.0,46 2026.0,41 2040.0,40 C2100.0,36 2240.0,33 2308.0,35 C2326.0,36 2336.0,42 2344.0,52 C2360.0,74 2380.0,88 2420.0,90 C2434.0,87 2448.0,93 2460,90 C2498.0,89 2530.0,64 2574.0,42 C2600.0,28 2632.0,18 2662.0,20 C2694.0,22 2716.0,36 2748.0,38 C2774.0,39 2798.0,16 2834.0,11 C2872.0,8 2906.0,34 2942.0,54 C2980.0,74 3012.0,88 3060.0,90 C3160,92 3260,88 3380,91 C3520,94 3640,90 3800,93 L3800,120 Z" fill="var(--creme)" opacity="0.38"/></g><text x="720" y="81" fill="var(--creme)">PEDRA REDONDA</text><g fill="var(--creme)"><use href="#arau" transform="translate(48,95.4) scale(0.84)"/><use href="#arau" transform="translate(104,98.3) scale(0.56)"/><use href="#arau" transform="translate(238,102.6) scale(0.74)"/><use href="#arau" transform="translate(446,96.6) scale(0.9)"/><use href="#arau" transform="translate(500,94.6) scale(0.58)"/><use href="#arau" transform="translate(902,102.4) scale(0.6)"/><use href="#arau" transform="translate(950,100.3) scale(1.0)"/><use href="#arau" transform="translate(1002,97.0) scale(0.72)"/><use href="#arau" transform="translate(1052,93.5) scale(0.5)"/><use href="#arau" transform="translate(1228,89.7) scale(0.66)"/><use href="#arau" transform="translate(1284,91.9) scale(0.94)"/><use href="#arau" transform="translate(1400,98.5) scale(0.6)"/></g><path d="M0,90 C90,94 190,102 310,99 C430,96 500,88 610,92 C700,95 770,102 880,100 C990,98 1060,86 1180,86 C1280,86 1360,95 1440,97 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
+  <div class="serra" style="background:var(--verde);--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--creme)" opacity="0.36"><path d="M0,72 C110,66 200,78 320,84 C450,90 540,66 670,62 C800,58 880,80 1010,86 C1130,91 1230,70 1340,66 C1390,64 1420,68 1440,70 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(214,79.3) scale(0.5)"/><use href="#arau" transform="translate(250,81.8) scale(0.42)"/><use href="#arau" transform="translate(486,79.6) scale(0.46)"/><use href="#arau" transform="translate(700,63.5) scale(0.54)"/><use href="#arau" transform="translate(742,64.4) scale(0.44)"/><use href="#arau" transform="translate(1034,88.7) scale(0.5)"/><use href="#arau" transform="translate(1258,73.7) scale(0.46)"/><use href="#arau" transform="translate(1294,70.6) scale(0.52)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(58,95.9) scale(1.0)"/><use href="#arau" transform="translate(118,99.0) scale(0.7)"/><use href="#arau" transform="translate(300,102.2) scale(0.8)"/><use href="#arau" transform="translate(362,100.3) scale(1.15)"/><use href="#arau" transform="translate(426,97.5) scale(0.76)"/><use href="#arau" transform="translate(560,93.9) scale(0.7)"/><use href="#arau" transform="translate(614,95.1) scale(1.0)"/><use href="#arau" transform="translate(822,103.3) scale(0.78)"/><use href="#arau" transform="translate(884,102.9) scale(1.2)"/><use href="#arau" transform="translate(948,100.5) scale(0.82)"/><use href="#arau" transform="translate(1122,89.9) scale(0.95)"/><use href="#arau" transform="translate(1178,89.0) scale(0.68)"/><use href="#arau" transform="translate(1340,95.1) scale(1.1)"/><use href="#arau" transform="translate(1402,98.6) scale(0.74)"/></g><path d="M0,90 C90,94 190,102 310,99 C430,96 500,88 610,92 C700,95 770,102 880,100 C990,98 1060,86 1180,86 C1280,86 1360,95 1440,97 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
 
   <section class="section loja-sec" id="a-loja">
     <div class="container">
@@ -107,7 +157,7 @@
     </div>
   </section>
 
-  <div class="serra" style="background:var(--creme);--m:var(--verde)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g transform="translate(-900,0)"><path d="M-700,120 L-700,93 C-560,90 -430,95 -300,92 C-180,89 -60,94 60,91 C140,89 210,92 270,90 C295.0,89 310.0,64 348.0,47 C378.0,33 428.0,25 460.0,29 L475.0,36 L487.0,68 L498.0,42 C522.0,31 572.0,33 604.0,46 C642.0,60 672.0,82 730.0,90 C758.0,87 786.0,93 810,90 C845.0,89 860.0,54 914.0,35 C964.0,17 1118.0,13 1182.0,33 C1242.0,52 1265.0,88 1310.0,90 C1343.2,87 1376.5,93 1405,90 C1440.0,89 1468.0,78 1504.0,68 C1534.0,60 1558.0,42 1584.0,25 C1596.0,17 1610.0,12 1620.0,12 C1632.0,13 1642.0,22 1654.0,36 C1668.0,52 1690.0,58 1718.0,63 C1754.0,70 1785.0,88 1835.0,90 C1871.8,87 1908.5,93 1940,90 C1968.0,89 1988.0,72 2008.0,54 C2016.0,46 2026.0,41 2040.0,40 C2100.0,36 2240.0,33 2308.0,35 C2326.0,36 2336.0,42 2344.0,52 C2360.0,74 2380.0,88 2420.0,90 C2434.0,87 2448.0,93 2460,90 C2498.0,89 2530.0,64 2574.0,42 C2600.0,28 2632.0,18 2662.0,20 C2694.0,22 2716.0,36 2748.0,38 C2774.0,39 2798.0,16 2834.0,11 C2872.0,8 2906.0,34 2942.0,54 C2980.0,74 3012.0,88 3060.0,90 C3160,92 3260,88 3380,91 C3520,94 3640,90 3800,93 L3800,120 Z" fill="var(--verde)" opacity="0.38"/></g><text x="720" y="81" fill="var(--verde)">CHAPÉU DO BISPO</text><g fill="var(--verde)"><use href="#arau" transform="translate(110,99.4) scale(0.78)"/><use href="#arau" transform="translate(162,96.9) scale(0.54)"/><use href="#arau" transform="translate(330,91.1) scale(0.9)"/><use href="#arau" transform="translate(410,91.7) scale(0.5)"/><use href="#arau" transform="translate(462,93.4) scale(0.72)"/><use href="#arau" transform="translate(930,96.7) scale(0.96)"/><use href="#arau" transform="translate(984,94.3) scale(0.62)"/><use href="#arau" transform="translate(1150,92.3) scale(0.56)"/><use href="#arau" transform="translate(1204,93.8) scale(0.86)"/><use href="#arau" transform="translate(1346,99.6) scale(0.7)"/><use href="#arau" transform="translate(1398,99.7) scale(0.5)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--verde)"/></svg></div>
+  <div class="serra" style="background:var(--creme);--m:var(--verde)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--verde)" opacity="0.36"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--verde)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--verde)"/></svg></div>
   <section class="regua kit" id="kit">
     <div class="container">
       <div>
@@ -119,7 +169,7 @@
       <div>
         <ul class="kit__itens">
           <li>2 garrafas de 600 ml da Pilsen Arsenal da Cerveja</li>
-          <li>Puro malte, tipo premium lager, 4,5% de álcool</li>
+          <li>Pilsen puro malte, feita com lúpulo alemão e malte nacional, 4,5% de álcool</li>
           <li>Caixa de presente com alça e Monte Verde no rótulo</li>
         </ul>
         <p class="kit__monte"><b>Quer outras cervejas?</b> Monte o seu kit na loja, com os rótulos que você escolher.</p>
@@ -128,5 +178,137 @@
       </div>
     </div>
   </section>
-  <div class="serra" style="background:var(--verde);--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g transform="translate(-1460,0)"><path d="M-700,120 L-700,93 C-560,90 -430,95 -300,92 C-180,89 -60,94 60,91 C140,89 210,92 270,90 C295.0,89 310.0,64 348.0,47 C378.0,33 428.0,25 460.0,29 L475.0,36 L487.0,68 L498.0,42 C522.0,31 572.0,33 604.0,46 C642.0,60 672.0,82 730.0,90 C758.0,87 786.0,93 810,90 C845.0,89 860.0,54 914.0,35 C964.0,17 1118.0,13 1182.0,33 C1242.0,52 1265.0,88 1310.0,90 C1343.2,87 1376.5,93 1405,90 C1440.0,89 1468.0,78 1504.0,68 C1534.0,60 1558.0,42 1584.0,25 C1596.0,17 1610.0,12 1620.0,12 C1632.0,13 1642.0,22 1654.0,36 C1668.0,52 1690.0,58 1718.0,63 C1754.0,70 1785.0,88 1835.0,90 C1871.8,87 1908.5,93 1940,90 C1968.0,89 1988.0,72 2008.0,54 C2016.0,46 2026.0,41 2040.0,40 C2100.0,36 2240.0,33 2308.0,35 C2326.0,36 2336.0,42 2344.0,52 C2360.0,74 2380.0,88 2420.0,90 C2434.0,87 2448.0,93 2460,90 C2498.0,89 2530.0,64 2574.0,42 C2600.0,28 2632.0,18 2662.0,20 C2694.0,22 2716.0,36 2748.0,38 C2774.0,39 2798.0,16 2834.0,11 C2872.0,8 2906.0,34 2942.0,54 C2980.0,74 3012.0,88 3060.0,90 C3160,92 3260,88 3380,91 C3520,94 3640,90 3800,93 L3800,120 Z" fill="var(--creme)" opacity="0.38"/></g><text x="720" y="81" fill="var(--creme)">PLATÔ</text><g fill="var(--creme)"><use href="#arau" transform="translate(70,95.2) scale(0.6)"/><use href="#arau" transform="translate(124,92.6) scale(0.92)"/><use href="#arau" transform="translate(300,89.4) scale(0.7)"/><use href="#arau" transform="translate(392,92.2) scale(0.56)"/><use href="#arau" transform="translate(440,94.6) scale(0.98)"/><use href="#arau" transform="translate(492,97.5) scale(0.7)"/><use href="#arau" transform="translate(968,91.8) scale(0.84)"/><use href="#arau" transform="translate(1022,91.5) scale(0.52)"/><use href="#arau" transform="translate(1196,98.1) scale(0.9)"/><use href="#arau" transform="translate(1252,100.3) scale(0.6)"/><use href="#arau" transform="translate(1370,99.2) scale(0.78)"/></g><path d="M0,96 C110,90 210,84 330,87 C450,90 540,100 660,100 C780,100 850,92 960,89 C1080,86 1170,96 1280,98 C1350,99 1400,94 1440,92 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
+  <div class="serra" style="background:var(--verde);--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false" style="transform:scaleX(-1)"><g fill="var(--creme)" opacity="0.36"><path d="M0,86 C140,74 270,62 410,68 C540,74 620,90 750,86 C880,82 990,60 1130,62 C1260,64 1360,78 1440,84 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(330,68.4) scale(0.5)"/><use href="#arau" transform="translate(545,79.8) scale(0.45)"/><use href="#arau" transform="translate(582,82.9) scale(0.54)"/><use href="#arau" transform="translate(868,80.2) scale(0.5)"/><use href="#arau" transform="translate(906,76.7) scale(0.42)"/><use href="#arau" transform="translate(1140,64.2) scale(0.48)"/><use href="#arau" transform="translate(1182,65.5) scale(0.54)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(118,92.9) scale(0.8)"/><use href="#arau" transform="translate(176,90.6) scale(1.1)"/><use href="#arau" transform="translate(240,89.3) scale(0.7)"/><use href="#arau" transform="translate(418,93.5) scale(1.0)"/><use href="#arau" transform="translate(476,96.6) scale(0.72)"/><use href="#arau" transform="translate(642,102.9) scale(0.85)"/><use href="#arau" transform="translate(704,102.6) scale(1.2)"/><use href="#arau" transform="translate(766,100.9) scale(0.78)"/><use href="#arau" transform="translate(982,91.6) scale(1.05)"/><use href="#arau" transform="translate(1042,91.8) scale(0.7)"/><use href="#arau" transform="translate(1252,100.3) scale(0.9)"/><use href="#arau" transform="translate(1312,101.1) scale(1.15)"/><use href="#arau" transform="translate(1374,99.0) scale(0.75)"/></g><path d="M0,96 C110,90 210,84 330,87 C450,90 540,100 660,100 C780,100 850,92 960,89 C1080,86 1170,96 1280,98 C1350,99 1400,94 1440,92 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
 </div>
+
+<!-- ================= RÉGUA ================= -->
+
+
+<!-- ================= KITS ================= -->
+
+
+<!-- ================= CERVEJAS DE MONTE VERDE ================= -->
+
+
+<!-- ================= CARDÁPIO (queijos e embutidos, só Galeria Suíça) ================= -->
+
+
+<!-- ================= EVENTOS ================= -->
+
+
+<!-- ================= LOJAS (em todas as páginas) ================= -->
+<section class="section linha" id="lojas">
+  <div class="container">
+    
+    <div class="head" data-fora="cardapio">
+      <p class="rotulo"><i data-vista="inicio">04</i>Duas lojas</p>
+      <h2>A 3 minutos a pé uma da outra.</h2>
+      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. A régua existe nas duas.</p>
+    </div>
+    <div class="lojas">
+      <article class="loja">
+        <div class="carrossel carrossel--loja" id="fotos-gs" data-tempo="4200" role="region" aria-roledescription="carrossel" aria-label="Fotos da loja Galeria Suíça" tabindex="0">
+        <div class="carrossel__trilho">
+          <img src="/img/gs.jpg" alt="Casal com a régua de degustação na mesa da calçada da Galeria Suíça" loading="lazy">
+          <img src="/img/gs-2.jpg" alt="Cerveja La Trappe sendo servida na taça, no balcão da Galeria Suíça" loading="lazy">
+          <img src="/img/gs-3.jpg" alt="Tábua de queijos e embutidos com as taças da régua ao fundo, na Galeria Suíça" loading="lazy">
+          <img src="/img/gs-4.jpg" alt="Delirium Tremens servida com tábua de frios, na Galeria Suíça" loading="lazy">
+        </div>
+        <button class="carrossel__seta carrossel__seta--ant" type="button" aria-label="Foto anterior">‹</button>
+        <button class="carrossel__seta carrossel__seta--prox" type="button" aria-label="Próxima foto">›</button>
+        <div class="carrossel__pontos" aria-hidden="true"></div>
+      </div>
+        <div class="loja__corpo">
+          <p class="loja__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
+          <h3 class="loja__nome cond">Galeria Suíça</h3>
+          <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
+          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
+          <p>Degustação, porções e atendimento consultivo para viver a experiência com calma.</p>
+          <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
+        </div>
+      </article>
+      <article class="loja" data-fora="cardapio">
+        <div class="carrossel carrossel--loja" id="fotos-vg" data-tempo="4700" role="region" aria-roledescription="carrossel" aria-label="Fotos da loja Vila Germânica" tabindex="0">
+        <div class="carrossel__trilho">
+          <img src="/img/vg-1.jpg" alt="Fachada do Arsenal da Cerveja na Vila Germânica, à noite" loading="lazy">
+          <img src="/img/vg-2.jpg" alt="Régua de degustação na sacada da Vila Germânica, com a vila ao fundo" loading="lazy">
+          <img src="/img/vg-3.jpg" alt="Régua de degustação em frente às prateleiras da loja da Vila Germânica" loading="lazy">
+          <img src="/img/vg-4.jpg" alt="Prateleiras de cervejas nacionais, copos e taças na Vila Germânica" loading="lazy">
+          <img src="/img/vg-5.jpg" alt="Pódio com as cervejas mais vendidas, na loja da Vila Germânica" loading="lazy">
+        </div>
+        <button class="carrossel__seta carrossel__seta--ant" type="button" aria-label="Foto anterior">‹</button>
+        <button class="carrossel__seta carrossel__seta--prox" type="button" aria-label="Próxima foto">›</button>
+        <div class="carrossel__pontos" aria-hidden="true"></div>
+      </div>
+        <div class="loja__corpo">
+          <p class="loja__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
+          <h3 class="loja__nome cond">Vila Germânica</h3>
+          <p class="loja__end">Av. Monte Verde, 1057 · Monte Verde, MG</p>
+          <p class="loja__horario">Domingo a quinta das 10h às 22h. Sexta até 23h. Sábado até meia-noite.</p>
+          <p>Kits, presentes e uma forte curadoria de cervejas mineiras para levar Monte Verde com você.</p>
+          <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PERGUNTAS (uma lista por página) ================= -->
+<section class="section linha" data-vista="inicio">
+  <div class="container faqw">
+    <div class="head">
+      <p class="rotulo"><i>05</i>Perguntas diretas</p>
+      <h2>Antes de vir.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Como funciona a régua de degustação?</summary><p>Em cada loja há 6 estilos de chopp engatados. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Pode dividir no casal.</p></details>
+      <details><summary>Precisa reservar a degustação?</summary><p>Não — a régua é por ordem de chegada, conforme o funcionamento das lojas. É só chegar.</p></details>
+      <details><summary>Qual o horário do Arsenal da Cerveja?</summary><p>A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite.</p></details>
+      <details><summary>Tem venda online?</summary><p>Por enquanto, não. Kits e rótulos são vendidos somente nas lojas físicas, em Monte Verde.</p></details>
+      <details><summary>Qual loja escolher?</summary><p>Galeria Suíça para degustação, porções e experiência com calma; Vila Germânica para kits, presentes e uma forte curadoria de cervejas mineiras. A régua existe nas duas.</p></details>
+      <details><summary>Posso levar meu pet?</summary><p>Pode. Aceitamos pets nas duas lojas.</p></details>
+      <details><summary>O kit de R$ 39,90 é vendido online?</summary><p>Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente.</p></details>
+      <details><summary>Vocês vendem as cervejas da Fritz e da Cervejaria Monte Verde?</summary><p>Sim. Fritz e Cervejaria Monte Verde, duas cervejarias de Monte Verde, estão na prateleira do Arsenal, em garrafa, para levar ou montar um kit.</p></details>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<div class="serra" style="background:var(--creme);--m:var(--branco)" aria-hidden="true" data-fora="degustacao"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false" style="transform:scaleX(-1)"><g fill="var(--verde)" opacity="0.14"><path d="M0,72 C110,66 200,78 320,84 C450,90 540,66 670,62 C800,58 880,80 1010,86 C1130,91 1230,70 1340,66 C1390,64 1420,68 1440,70 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(214,79.3) scale(0.5)"/><use href="#arau" transform="translate(250,81.8) scale(0.42)"/><use href="#arau" transform="translate(486,79.6) scale(0.46)"/><use href="#arau" transform="translate(700,63.5) scale(0.54)"/><use href="#arau" transform="translate(742,64.4) scale(0.44)"/><use href="#arau" transform="translate(1034,88.7) scale(0.5)"/><use href="#arau" transform="translate(1258,73.7) scale(0.46)"/><use href="#arau" transform="translate(1294,70.6) scale(0.52)"/></g><g fill="var(--verde)" opacity="0.4"><use href="#arau" transform="translate(58,95.9) scale(1.0)"/><use href="#arau" transform="translate(118,99.0) scale(0.7)"/><use href="#arau" transform="translate(300,102.2) scale(0.8)"/><use href="#arau" transform="translate(362,100.3) scale(1.15)"/><use href="#arau" transform="translate(426,97.5) scale(0.76)"/><use href="#arau" transform="translate(560,93.9) scale(0.7)"/><use href="#arau" transform="translate(614,95.1) scale(1.0)"/><use href="#arau" transform="translate(822,103.3) scale(0.78)"/><use href="#arau" transform="translate(884,102.9) scale(1.2)"/><use href="#arau" transform="translate(948,100.5) scale(0.82)"/><use href="#arau" transform="translate(1122,89.9) scale(0.95)"/><use href="#arau" transform="translate(1178,89.0) scale(0.68)"/><use href="#arau" transform="translate(1340,95.1) scale(1.1)"/><use href="#arau" transform="translate(1402,98.6) scale(0.74)"/></g><path d="M0,90 C90,94 190,102 310,99 C430,96 500,88 610,92 C700,95 770,102 880,100 C990,98 1060,86 1180,86 C1280,86 1360,95 1440,97 L1440,120 L0,120 Z" fill="var(--branco)"/></svg></div>
+<section class="final" data-fora="degustacao">
+  <div class="container">
+    <img src="/img/selo.png" alt="Arsenal da Cerveja — Esquadrão de Bebedores de Elite, Monte Verde MG" loading="lazy">
+    <h2>Te esperamos na avenida principal.</h2>
+    <p class="final__sub">Desde 2013 em Monte Verde. A régua, um kit para presentear ou uma boa conversa sobre cerveja.</p>
+    <a class="cta" href="/degustacao">Fazer degustação</a>
+    <a class="final__link" href="#lojas" data-rola="#lojas">Ver lojas →</a>
+  </div>
+</section>
+</main>
+
+<div class="serra" style="background:var(--branco);--m:var(--verde)" aria-hidden="true" data-fora="degustacao"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false" style="transform:scaleX(-1)"><g fill="var(--verde)" opacity="0.36"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--verde)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--verde)"/></svg></div>
+<footer class="ftr">
+  <div class="container">
+    <p class="estrelas" aria-hidden="true">★★★★★</p>
+    <p class="rotulo">Esquadrão de bebedores de elite</p>
+    <p>Cervejas especiais, degustação e presentes em Monte Verde, desde 2013.</p>
+    <p>Galeria Suíça: Av. Monte Verde, 858, loja 4 · Vila Germânica: Av. Monte Verde, 1057 · Monte Verde, Camanducaia, MG</p>
+    <p><a href="https://wa.me/553538860004" target="_blank" rel="noopener">WhatsApp (35) 3886-0004</a></p>
+    <p class="ftr__links"><a href="/">Início</a><a href="/degustacao">Régua de degustação</a><a href="/kits">Kits e presentes</a><a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a><a href="/eventos">Calendário de eventos</a></p>
+    <small>Se beber, não dirija. Venda e consumo de bebidas alcoólicas proibidos para menores de 18 anos.</small>
+  </div>
+</footer>
+
+<nav class="sticky" aria-label="Atalhos">
+  <a href="/" data-v="inicio" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg>Início</a>
+  <a href="/degustacao" data-v="degustacao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-.8 10a3.2 3.2 0 0 1-6.4 0L8 3ZM12 16.5V21M9 21h6"/></svg>Degustação</a>
+  <a href="/kits" data-v="kits"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8Z"/><path d="M8.5 8V6.2A3.5 3.5 0 0 1 12 2.7a3.5 3.5 0 0 1 3.5 3.5V8"/></svg>Kits</a>
+  <a href="#lojas" data-rola="#lojas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2"/></svg>Lojas</a>
+</nav>

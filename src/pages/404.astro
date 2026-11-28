@@ -1,5 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
+import corpo from '../partials/404.html?raw';
 ---
 
 <Site
@@ -7,13 +8,5 @@ import Site from '../layouts/Site.astro';
   description="Essa página não existe. Veja a régua de degustação e as lojas do Arsenal da Cerveja em Monte Verde."
   path="/404"
   noindex
->
-  <section class="section">
-    <div class="container">
-      <p class="rotulo">Erro 404</p>
-      <h1>Essa página evaporou como colarinho.</h1>
-      <p class="sub" style="margin-top:1rem">O endereço não existe ou mudou. A régua de degustação e as duas lojas na avenida principal de Monte Verde continuam no mesmo lugar.</p>
-      <p style="margin-top:1.5rem"><a class="cta" href="/">Voltar ao início</a></p>
-    </div>
-  </section>
-</Site>
+  corpo={corpo}
+/>

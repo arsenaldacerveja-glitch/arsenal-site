@@ -21,6 +21,10 @@
       "a": "Galeria Suíça para degustação, porções e experiência com calma; Vila Germânica para kits, presentes e uma forte curadoria de cervejas mineiras. A régua existe nas duas."
     },
     {
+      "q": "Posso levar meu pet?",
+      "a": "Pode. Aceitamos pets nas duas lojas."
+    },
+    {
       "q": "O kit de R$ 39,90 é vendido online?",
       "a": "Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente."
     },
@@ -47,8 +51,8 @@
       "a": "Nas duas. A Galeria Suíça tem mesas e porções para ficar com calma; a Vila Germânica fica a 3 minutos a pé."
     },
     {
-      "q": "Pode levar pet?",
-      "a": "Pode. As lojas são pet friendly."
+      "q": "Posso levar meu pet?",
+      "a": "Pode. Aceitamos pets nas duas lojas."
     }
   ],
   "kits": [
@@ -95,6 +99,7 @@
       "a": "Pode. O kit personalizado é montado na loja com os rótulos que você escolher."
     }
   ],
+  "cardapio": [],
   "eventos": [
     {
       "q": "Quando é o Natal nas Montanhas 2026?",

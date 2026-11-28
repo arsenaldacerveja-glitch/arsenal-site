@@ -1,7 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
 import corpo from '../partials/cervejas-de-monte-verde.html?raw';
-import faq from '../partials/cervejas-de-monte-verde-faq.html?raw';
 ---
 
 <Site
@@ -9,7 +8,5 @@ import faq from '../partials/cervejas-de-monte-verde-faq.html?raw';
   description="Fritz e Cervejaria Monte Verde: a história de cada uma, os rótulos e onde provar e comprar as duas no mesmo lugar, na avenida principal de Monte Verde."
   path="/cervejas-de-monte-verde"
   vista="cervejas-de-monte-verde"
-  faq={faq}
->
-  <Fragment set:html={corpo} />
-</Site>
+  corpo={corpo}
+/>

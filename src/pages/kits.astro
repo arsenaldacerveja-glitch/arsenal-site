@@ -1,7 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
 import corpo from '../partials/kits.html?raw';
-import faq from '../partials/kits-faq.html?raw';
 ---
 
 <Site
@@ -9,7 +8,5 @@ import faq from '../partials/kits-faq.html?raw';
   description="A melhor lembrança de Monte Verde: Kit Arsenal com 2 Pilsen puro malte na caixa de presente por R$ 39,90, ou monte o seu entre mais de 200 rótulos."
   path="/kits"
   vista="kits"
-  faq={faq}
->
-  <Fragment set:html={corpo} />
-</Site>
+  corpo={corpo}
+/>

@@ -1,7 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
 import corpo from '../partials/degustacao.html?raw';
-import faq from '../partials/degustacao-faq.html?raw';
 ---
 
 <Site
@@ -9,7 +8,5 @@ import faq from '../partials/degustacao-faq.html?raw';
   description="Degustação de cerveja em Monte Verde: 4 chopps à sua escolha, 200 ml cada, por R$ 60. Sem reserva, nas duas lojas do Arsenal da Cerveja."
   path="/degustacao"
   vista="degustacao"
-  faq={faq}
->
-  <Fragment set:html={corpo} />
-</Site>
+  corpo={corpo}
+/>

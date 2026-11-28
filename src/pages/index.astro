@@ -1,7 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
 import corpo from '../partials/inicio.html?raw';
-import faq from '../partials/inicio-faq.html?raw';
 ---
 
 <Site
@@ -9,7 +8,5 @@ import faq from '../partials/inicio-faq.html?raw';
   description="Loja de cervejas especiais em Monte Verde desde 2013: mais de 200 rótulos, régua de degustação por R$ 60 e kits para presente, em duas lojas na avenida."
   path="/"
   vista="inicio"
-  faq={faq}
->
-  <Fragment set:html={corpo} />
-</Site>
+  corpo={corpo}
+/>
