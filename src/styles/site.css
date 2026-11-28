@@ -374,6 +374,11 @@ h1 .rotulo{display:block;line-height:1.4;letter-spacing:.12em}
 .agenda-dia li[data-hoje] b::after{content:' · hoje';color:var(--verde)}
 .eventos__2027{max-width:60ch;color:var(--creme-70)}
 .eventos__2027 b{color:var(--preto);font-weight:600}
+.fazer{list-style:none;padding:0;display:grid;gap:22px;max-width:780px}
+.fazer h3{font-size:1.5rem;line-height:1.05;margin-bottom:6px}
+.fazer p{color:var(--creme-70);max-width:60ch}
+.fazer a{font-weight:600;color:var(--verde);white-space:nowrap}
+@media (min-width:760px){.fazer{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;max-width:none}}
 
 /* ===== seção da loja: esteira de cervejas famosas + o que tem na prateleira ===== */
 #a-loja,#kit{scroll-margin-top:64px}

@@ -16,7 +16,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 doc = (PREVIA / 'index.html').read_text(encoding='utf-8')
 
 ROTAS = {'inicio': '/', 'degustacao': '/degustacao', 'kits': '/kits',
-         'cervejas-de-monte-verde': '/cervejas-de-monte-verde', 'cardapio': '/cardapio', 'eventos': '/eventos'}
+         'cervejas-de-monte-verde': '/cervejas-de-monte-verde', 'cardapio': '/cardapio', 'eventos': '/o-que-fazer-em-monte-verde'}
 
 def entre(s, ini, fim, inclui_fim=False):
     a = s.index(ini); b = s.index(fim, a)
