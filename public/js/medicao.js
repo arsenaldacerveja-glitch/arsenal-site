@@ -69,7 +69,7 @@
   document.head.appendChild(st);
   var d = document.createElement('div');
   d.className = 'avc'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Aviso de cookies');
-  d.innerHTML = '<p>Usamos cookies para medir as visitas e os anúncios do site.' + (cfg.politicaUrl ? ' <a href="' + cfg.politicaUrl + '">Política de privacidade</a>' : '') + '</p><div><button type="button">Recusar</button><button type="button" data-ok>Aceitar</button></div>';
+  d.innerHTML = '<p>Podemos usar cookies para melhorar o site e os nossos anúncios? É só um toque.' + (cfg.politicaUrl ? ' <a href="' + cfg.politicaUrl + '">Política de privacidade</a>' : '') + '</p><div><button type="button">Recusar</button><button type="button" data-ok>Aceitar</button></div>';
   d.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var ok = b.hasAttribute('data-ok'); grava(ok ? 'sim' : 'nao'); d.remove(); if (ok) liga();
