@@ -6,6 +6,7 @@
  */
 import '../styles/site.css';
 import faqs from '../data/faqs.json';
+import medicao from '../data/medicao.json';
 
 type Vista = 'inicio' | 'degustacao' | 'kits' | 'cervejas-de-monte-verde' | 'cardapio' | 'eventos';
 
@@ -18,10 +19,14 @@ interface Props {
   vista?: Vista;
   /** HTML do corpo da página. */
   corpo: string;
+  /** Imagem de compartilhamento (1200×630) em /public/og. */
+  ogImage?: string;
   noindex?: boolean;
 }
 
-const { title, description, path, vista, corpo, noindex = false } = Astro.props;
+const { title, description, path, vista, corpo, ogImage = '/og/og-home.jpg', noindex = false } = Astro.props;
+// Medição só entra no HTML quando há algum ID preenchido em src/data/medicao.json.
+const temMedicao = Boolean(medicao.metaPixelId || medicao.ga4Id || medicao.googleAdsId);
 const SITE = 'https://arsenaldacerveja.com';
 const canonical = SITE + (path === '/' ? '/' : path);
 
@@ -81,10 +86,13 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={SITE + '/og/og-home.jpg'} />
+    <meta property="og:image" content={SITE + ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="pt_BR" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#eee4d0" />
+    {medicao.metaDomainVerification && <meta name="facebook-domain-verification" content={medicao.metaDomainVerification} />}
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -97,5 +105,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
   <body>
     <Fragment set:html={corpo} />
     <script is:inline src="/js/site.js" defer></script>
+    {temMedicao && <script is:inline set:html={'window.MEDICAO=' + JSON.stringify(medicao)} />}
+    {temMedicao && <script is:inline src="/js/medicao.js" defer></script>}
   </body>
 </html>

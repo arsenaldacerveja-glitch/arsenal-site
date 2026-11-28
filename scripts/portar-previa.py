@@ -9,6 +9,7 @@ Também grava src/styles/site.css, public/js/site.js, src/data/faqs.json e copia
 Não edite os arquivos gerados à mão: mude a prévia e rode de novo.
 """
 import re, json, html, sys, shutil, pathlib
+from PIL import Image
 
 PREVIA = pathlib.Path(sys.argv[1])
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -52,6 +53,22 @@ def filtra(s, vista):
             i = m.start() + len(abre)
     return s
 
+_dim = {}
+def dimensoes(s):
+    """Põe width/height em cada <img> (o navegador reserva o espaço e a página não pula ao carregar)
+    e marca a primeira foto grande da página como prioridade de carregamento."""
+    primeira = [True]
+    def troca(m):
+        tag = m.group(0); src = re.search(r'src="img/([^"]+)"', tag)
+        if not src or ' width=' in tag: return tag
+        nome = src.group(1)
+        if nome not in _dim: _dim[nome] = Image.open(PREVIA / 'img' / nome).size
+        w, h = _dim[nome]; extra = ' width="%d" height="%d"' % (w, h)
+        if 'loading="lazy"' not in tag and w >= 600 and primeira[0]:
+            primeira[0] = False; extra += ' fetchpriority="high"'
+        return tag[:-1] + extra + '>'
+    return re.sub(r'<img\b[^>]*>', troca, s)
+
 def links(s):
     for v, u in ROTAS.items():
         s = s.replace('href="#%s"' % v, 'href="%s"' % u)
@@ -60,6 +77,9 @@ def links(s):
 # CSS
 css = entre(doc, '<style>', '</style>')[len('<style>'):]
 css = re.sub(r'\n\.aviso\{[^\n]*', '', css)
+# width/height nas fotos pedem height:auto para não esticar onde o CSS só define a largura
+css = css.replace('img{display:block;max-width:100%}', 'img{display:block;max-width:100%;height:auto}', 1)
+assert 'max-width:100%;height:auto}' in css
 grava('src/styles/site.css', css.strip('\n'))
 
 # JS: tudo, menos a troca de páginas pelo # (no site cada página tem endereço próprio)
@@ -76,7 +96,7 @@ corpo = entre(doc, '<header class="hdr">', '<script>\n// Horários')
 assert 'class="aviso"' not in corpo
 faqs = {}
 for v in ROTAS:
-    s = links(filtra(corpo, v))
+    s = links(dimensoes(filtra(corpo, v)))
     assert 'data-fora="%s"' % v not in s
     assert not re.search(r'data-vista="(?!%s")' % re.escape(v), s), v
     s = s.replace('data-v="%s"' % v, 'data-v="%s" aria-current="page"' % v)
@@ -86,7 +106,7 @@ for v in ROTAS:
     faqs[v] = [{'q': limpa(q), 'a': limpa(r)} for q, r in qa]
 
 # Página 404: mesma moldura, sem conteúdo de nenhuma vista
-s = links(filtra(corpo, '404'))
+s = links(dimensoes(filtra(corpo, '404')))
 aviso = '''<section class="section"><div class="container">
   <p class="rotulo">Erro 404</p>
   <h1>Essa página evaporou como colarinho.</h1>
@@ -101,4 +121,16 @@ grava('src/data/faqs.json', json.dumps(faqs, ensure_ascii=False, indent=2))
 dest = RAIZ / 'public' / 'img'
 if dest.exists(): shutil.rmtree(dest)
 shutil.copytree(PREVIA / 'img', dest)
+
+# Imagens de compartilhamento (1200x630), uma por página de entrada
+def og(origem, nome, foco=0.4):
+    im = Image.open(PREVIA / 'img' / origem).convert('RGB'); w, h = im.size
+    if w / h > 1200 / 630:
+        cw = int(h * 1200 / 630); x = (w - cw) // 2; im = im.crop((x, 0, x + cw, h))
+    else:
+        ch = int(w * 630 / 1200); y = int((h - ch) * foco); im = im.crop((0, y, w, y + ch))
+    (RAIZ / 'public' / 'og').mkdir(parents=True, exist_ok=True)
+    im.resize((1200, 630), Image.LANCZOS).save(RAIZ / 'public' / 'og' / nome, quality=85)
+og('hero.jpg', 'og-home.jpg', 0.30); og('r6.jpg', 'og-degustacao.jpg', 0.5); og('kit-caixas.jpg', 'og-kits.jpg')
+og('cardapio-capa.jpg', 'og-cardapio.jpg'); og('fritz-linha.jpg', 'og-cervejas.jpg')
 print({k: len(x) for k, x in faqs.items()}, 'fotos:', len(list(dest.iterdir())))
