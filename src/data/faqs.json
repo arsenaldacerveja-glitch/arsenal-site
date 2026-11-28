@@ -29,8 +29,8 @@
       "a": "Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente."
     },
     {
-      "q": "Vocês vendem as cervejas da Fritz e da Cervejaria Monte Verde?",
-      "a": "Sim. Fritz e Cervejaria Monte Verde, duas cervejarias de Monte Verde, estão na prateleira do Arsenal, em garrafa, para levar ou montar um kit."
+      "q": "Vocês vendem as cervejas da Cervejaria Fritz e da Cervejaria Monte Verde?",
+      "a": "Sim. Cervejaria Fritz e Cervejaria Monte Verde, duas cervejarias de Monte Verde, estão na prateleira do Arsenal, em garrafa, para levar ou montar um kit."
     }
   ],
   "degustacao": [
@@ -80,19 +80,19 @@
   "cervejas-de-monte-verde": [
     {
       "q": "Quais cervejas de Monte Verde o Arsenal vende?",
-      "a": "Garrafas da Fritz e da Cervejaria Monte Verde, as duas com fábrica em Monte Verde, além de mais de 200 rótulos nacionais e importados."
+      "a": "Garrafas da Cervejaria Fritz e da Cervejaria Monte Verde, as duas com fábrica em Monte Verde, além de mais de 200 rótulos nacionais e importados."
     },
     {
-      "q": "O Arsenal da Cerveja é a fábrica da Fritz?",
-      "a": "Não. O Arsenal é uma loja independente de cervejas especiais, aberta em 2013. A fábrica e o restaurante da Fritz ficam na Rua Rolinha, 40."
+      "q": "O Arsenal da Cerveja é a fábrica da Cervejaria Fritz?",
+      "a": "Não. O Arsenal é uma loja independente de cervejas especiais, aberta em 2013. A fábrica e o restaurante da Cervejaria Fritz ficam na Rua Rolinha, 40."
     },
     {
       "q": "Onde comprar a cerveja da Cervejaria Monte Verde?",
       "a": "No Arsenal da Cerveja, nas lojas da Avenida Monte Verde, 858 e 1057, no horário das lojas, inclusive à noite e no fim de semana."
     },
     {
-      "q": "Onde comprar cerveja Fritz em Monte Verde?",
-      "a": "No Arsenal da Cerveja, em garrafas de 500 ml, e também na própria Fritz."
+      "q": "Onde comprar as cervejas da Cervejaria Fritz em Monte Verde?",
+      "a": "No Arsenal da Cerveja, em garrafas de 500 ml, e também na própria cervejaria, na Rua Rolinha, 40."
     },
     {
       "q": "Posso montar um kit com as duas cervejarias?",

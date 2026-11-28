@@ -10,7 +10,7 @@
   --creme:#eee4d0;
   --branco:#f8f2e4;
   --aberto:#4f9a3a;--fechado:#8a8272;
-  --creme-70:rgba(20,41,31,.78);--creme-50:rgba(20,41,31,.6);
+  --creme-70:rgba(20,41,31,.78);--creme-50:rgba(20,41,31,.68);
   --linha:rgba(20,41,31,.16);
   --titulo:'Roboto Serif',Georgia,serif;
   --texto:'Source Sans 3',-apple-system,'Segoe UI',Roboto,sans-serif;
@@ -112,7 +112,7 @@ h2{font-size:clamp(2.75rem,1.9rem + 4.4vw,4.75rem)}
 
 /* cabeçalho de seção */
 .head{display:grid;gap:12px;margin-bottom:40px;max-width:52rem}
-.head .rotulo i{font-style:normal;color:var(--creme-50);margin-right:10px}
+.head .rotulo i{font-style:normal;color:var(--creme-50);margin-right:5px}
 .head p.sub{color:var(--creme-70);font-size:1.125rem;max-width:44ch}
 
 /* passos */
@@ -240,7 +240,7 @@ h1 .rotulo{display:block;line-height:1.4;letter-spacing:.12em}
 .hero--oferta .hero__foto{aspect-ratio:3/2}
 .hero--oferta .hero__conteudo{margin-top:-18px}
 .hero--oferta h1{font-size:clamp(2.75rem,1.6rem + 5vw,5rem);margin-bottom:16px}
-.hero--oferta .hero__prova{max-width:34ch;font-size:1.125rem;margin-bottom:22px}
+.hero--oferta .hero__prova{max-width:34ch;font-size:1.125rem;margin-bottom:22px;text-wrap:pretty}
 .hero--oferta .lojas-status{margin-bottom:18px}
 .hero--oferta .cta{width:100%}
 .ficha{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:440px;margin-bottom:16px}
@@ -266,7 +266,9 @@ h1 .rotulo{display:block;line-height:1.4;letter-spacing:.12em}
 
 .cervejarias{display:grid;gap:22px}
 .cervejaria{background:var(--branco);border:1px solid var(--linha);border-radius:20px;overflow:hidden}
-.cervejaria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cervejaria figure{margin:0}
+.cervejaria img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cervejaria figcaption{padding:12px 22px 0;font-size:.875rem;line-height:1.4;color:var(--creme-70)}
 .cervejaria__corpo{padding:22px;display:grid;gap:12px}
 .cervejaria h3{font-size:2.5rem}
 .cervejaria h4{font-size:.9375rem;font-weight:600;margin-top:6px}

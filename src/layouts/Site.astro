@@ -4,6 +4,9 @@
  * O corpo de cada página (cabeçalho, conteúdo, rodapé) vem pronto de src/partials/*.html,
  * gerado da prévia por scripts/portar-previa.py, junto com site.css, site.js e faqs.json.
  */
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 import '../styles/site.css';
 import faqs from '../data/faqs.json';
 import medicao from '../data/medicao.json';
@@ -28,6 +31,21 @@ const { title, description, path, vista, corpo, ogImage = '/og/og-home.jpg', noi
 // Medição só entra no HTML quando há algum ID preenchido em src/data/medicao.json.
 const temMedicao = Boolean(medicao.metaPixelId || medicao.ga4Id || medicao.googleAdsId);
 const SITE = 'https://arsenaldacerveja.com';
+
+/**
+ * Endereço de um arquivo de /public com a "impressão digital" do conteúdo (?v=abc12345).
+ * O Cloudflare manda o navegador guardar /js/*.js por 4 horas. Sem isso, quem já visitou o site
+ * continua com o script antigo depois de uma atualização, enquanto o HTML já é o novo
+ * (foi o que deixou o topo mostrando "Horários" em vez de "Abre às 10h" em 28/11/2026).
+ */
+function comVersao(arquivo: string): string {
+  try {
+    const v = createHash('sha1').update(readFileSync(join(process.cwd(), 'public', arquivo))).digest('hex').slice(0, 8);
+    return arquivo + '?v=' + v;
+  } catch {
+    return arquivo;
+  }
+}
 const canonical = SITE + (path === '/' ? '/' : path);
 
 const grafo: object[] = [
@@ -104,8 +122,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
   </head>
   <body>
     <Fragment set:html={corpo} />
-    <script is:inline src="/js/site.js" defer></script>
+    <script is:inline src={comVersao('/js/site.js')} defer></script>
     {temMedicao && <script is:inline set:html={'window.MEDICAO=' + JSON.stringify(medicao)} />}
-    {temMedicao && <script is:inline src="/js/medicao.js" defer></script>}
+    {temMedicao && <script is:inline src={comVersao('/js/medicao.js')} defer></script>}
   </body>
 </html>
