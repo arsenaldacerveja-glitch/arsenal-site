@@ -1,0 +1,120 @@
+{
+  "inicio": [
+    {
+      "q": "Como funciona a régua de degustação?",
+      "a": "Em cada loja há 6 estilos de chopp engatados. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Pode dividir no casal."
+    },
+    {
+      "q": "Precisa reservar a degustação?",
+      "a": "Não — a régua é por ordem de chegada, conforme o funcionamento das lojas. É só chegar."
+    },
+    {
+      "q": "Qual o horário do Arsenal da Cerveja?",
+      "a": "A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite."
+    },
+    {
+      "q": "Tem venda online?",
+      "a": "Por enquanto, não. Kits e rótulos são vendidos somente nas lojas físicas, em Monte Verde."
+    },
+    {
+      "q": "Qual loja escolher?",
+      "a": "Galeria Suíça para degustação, porções e experiência com calma; Vila Germânica para kits, presentes e uma forte curadoria de cervejas mineiras. A régua existe nas duas."
+    },
+    {
+      "q": "O kit de R$ 39,90 é vendido online?",
+      "a": "Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente."
+    },
+    {
+      "q": "Vocês vendem as cervejas da Fritz e da Cervejaria Monte Verde?",
+      "a": "Sim. Fritz e Cervejaria Monte Verde, duas cervejarias de Monte Verde, estão na prateleira do Arsenal, em garrafa, para levar ou montar um kit."
+    }
+  ],
+  "degustacao": [
+    {
+      "q": "Quanto custa a régua de degustação?",
+      "a": "R$ 60. São 4 taças de 200 ml, 800 ml no total, e dá para dividir no casal."
+    },
+    {
+      "q": "Precisa reservar?",
+      "a": "Não. A régua é por ordem de chegada, no horário das lojas. É só chegar."
+    },
+    {
+      "q": "Quais chopps entram na régua?",
+      "a": "Cada loja mantém 6 estilos engatados, que mudam conforme o dia. Você escolhe 4, sozinho ou com a ajuda da equipe."
+    },
+    {
+      "q": "Em qual loja faço a degustação?",
+      "a": "Nas duas. A Galeria Suíça tem mesas e porções para ficar com calma; a Vila Germânica fica a 3 minutos a pé."
+    },
+    {
+      "q": "Pode levar pet?",
+      "a": "Pode. As lojas são pet friendly."
+    }
+  ],
+  "kits": [
+    {
+      "q": "O kit de R$ 39,90 é vendido online?",
+      "a": "Não. Como todos os kits, ele é vendido somente nas lojas físicas, em Monte Verde."
+    },
+    {
+      "q": "Precisa reservar o kit?",
+      "a": "Não precisa. É só passar em uma das lojas."
+    },
+    {
+      "q": "Posso trocar as cervejas do kit?",
+      "a": "Pode. O kit personalizado é montado com você na loja, com os rótulos que escolher; o valor muda conforme as garrafas."
+    },
+    {
+      "q": "Em qual loja compro?",
+      "a": "Nas duas. A Vila Germânica concentra kits, presentes e taças; a Galeria Suíça fica a 3 minutos a pé."
+    },
+    {
+      "q": "Vocês vendem taças e copos?",
+      "a": "Sim, há taças e copos para cada estilo de cerveja."
+    }
+  ],
+  "cervejas-de-monte-verde": [
+    {
+      "q": "Quais cervejas de Monte Verde o Arsenal vende?",
+      "a": "Garrafas da Fritz e da Cervejaria Monte Verde, as duas com fábrica em Monte Verde, além de mais de 200 rótulos nacionais e importados."
+    },
+    {
+      "q": "O Arsenal da Cerveja é a fábrica da Fritz?",
+      "a": "Não. O Arsenal é uma loja independente de cervejas especiais, aberta em 2013. A fábrica e o restaurante da Fritz ficam na Rua Rolinha, 40."
+    },
+    {
+      "q": "Onde comprar a cerveja da Cervejaria Monte Verde?",
+      "a": "No Arsenal da Cerveja, nas lojas da Avenida Monte Verde, 858 e 1057, no horário das lojas, inclusive à noite e no fim de semana."
+    },
+    {
+      "q": "Onde comprar cerveja Fritz em Monte Verde?",
+      "a": "No Arsenal da Cerveja, em garrafas de 500 ml, e também na própria Fritz."
+    },
+    {
+      "q": "Posso montar um kit com as duas cervejarias?",
+      "a": "Pode. O kit personalizado é montado na loja com os rótulos que você escolher."
+    }
+  ],
+  "eventos": [
+    {
+      "q": "Quando é o Natal nas Montanhas 2026?",
+      "a": "De 13 de novembro de 2026 a 30 de janeiro de 2027. As apresentações vão até 25 de dezembro; a decoração fica até o fim de janeiro."
+    },
+    {
+      "q": "As apresentações de Natal são gratuitas?",
+      "a": "Sim. A programação do Natal nas Montanhas é gratuita e aberta ao público."
+    },
+    {
+      "q": "Onde acontecem os desfiles de Natal?",
+      "a": "Na Avenida Monte Verde, a avenida principal da vila, onde ficam as duas lojas do Arsenal da Cerveja (números 858 e 1057)."
+    },
+    {
+      "q": "Qual o horário das lojas do Arsenal da Cerveja?",
+      "a": "A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite. O status de cada loja aparece no topo desta página."
+    },
+    {
+      "q": "Quando sai o calendário de eventos de 2027?",
+      "a": "Ele ainda não foi publicado pelos organizadores. Por enquanto, o primeiro evento de 2027 com data marcada é o Pedal Luz, em 8 de janeiro."
+    }
+  ]
+}

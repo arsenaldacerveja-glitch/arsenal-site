@@ -1,0 +1,15 @@
+---
+import Site from '../layouts/Site.astro';
+import corpo from '../partials/cervejas-de-monte-verde.html?raw';
+import faq from '../partials/cervejas-de-monte-verde-faq.html?raw';
+---
+
+<Site
+  title="Cervejas e cervejarias de Monte Verde | Arsenal da Cerveja"
+  description="Fritz e Cervejaria Monte Verde: a história de cada uma, os rótulos e onde provar e comprar as duas no mesmo lugar, na avenida principal de Monte Verde."
+  path="/cervejas-de-monte-verde"
+  vista="cervejas-de-monte-verde"
+  faq={faq}
+>
+  <Fragment set:html={corpo} />
+</Site>

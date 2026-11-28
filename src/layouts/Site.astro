@@ -1,0 +1,118 @@
+---
+/**
+ * Layout único do site (versão nov/2026: creme, verde e amarelo do selo).
+ * O miolo de cada página fica em src/partials/*.html e entra como HTML pronto.
+ * Estilos em src/styles/site.css; comportamento em public/js/site.js.
+ */
+import '../styles/site.css';
+import header from '../partials/header.html?raw';
+import lojas from '../partials/lojas.html?raw';
+import final from '../partials/final.html?raw';
+import footer from '../partials/footer.html?raw';
+import faqs from '../data/faqs.json';
+
+type Vista = 'inicio' | 'degustacao' | 'kits' | 'cervejas-de-monte-verde' | 'eventos';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Caminho da página, ex.: "/degustacao". */
+  path: string;
+  /** Qual conjunto de perguntas e qual item da barra de baixo marcar. Sem vista = página avulsa (404). */
+  vista?: Vista;
+  /** HTML das perguntas da página. */
+  faq?: string;
+  noindex?: boolean;
+}
+
+const { title, description, path, vista, faq = '', noindex = false } = Astro.props;
+const SITE = 'https://arsenaldacerveja.com';
+const canonical = SITE + (path === '/' ? '/' : path);
+
+// "04" antes de "Duas lojas" só existe na numeração da página inicial.
+const lojasHtml = vista === 'inicio'
+  ? lojas.replace('<i data-vista="inicio">04</i>', '<i>04</i>')
+  : lojas.replace('<i data-vista="inicio">04</i>', '');
+const footerHtml = vista ? footer.replace(`data-v="${vista}"`, `data-v="${vista}" aria-current="page"`) : footer;
+
+const grafo: object[] = [
+  {
+    '@type': 'Organization',
+    '@id': SITE + '/#org',
+    name: 'Arsenal da Cerveja',
+    url: SITE + '/',
+    foundingDate: '2013',
+    sameAs: ['https://www.instagram.com/arsenaldacerveja/'],
+  },
+  {
+    '@type': 'LiquorStore',
+    '@id': SITE + '/#galeria-suica',
+    name: 'Arsenal da Cerveja — Galeria Suíça',
+    parentOrganization: { '@id': SITE + '/#org' },
+    description: 'Loja de cervejas especiais com régua de degustação, porções e mais de 200 rótulos nacionais e importados.',
+    address: { '@type': 'PostalAddress', streetAddress: 'Av. Monte Verde, 858, loja 4 (Galeria Suíça)', addressLocality: 'Monte Verde, Camanducaia', addressRegion: 'MG', postalCode: '37650-000', addressCountry: 'BR' },
+    geo: { '@type': 'GeoCoordinates', latitude: -22.8633542, longitude: -46.0376359 },
+    priceRange: '$$',
+  },
+  {
+    '@type': 'LiquorStore',
+    '@id': SITE + '/#vila-germanica',
+    name: 'Arsenal da Cerveja — Vila Germânica',
+    parentOrganization: { '@id': SITE + '/#org' },
+    description: 'Loja de cervejas especiais com kits para presente, taças e curadoria de cervejas mineiras.',
+    address: { '@type': 'PostalAddress', streetAddress: 'Av. Monte Verde, 1057 (Vila Germânica)', addressLocality: 'Monte Verde, Camanducaia', addressRegion: 'MG', addressCountry: 'BR' },
+    priceRange: '$$',
+  },
+];
+if (vista && faqs[vista]?.length) {
+  grafo.push({
+    '@type': 'FAQPage',
+    '@id': canonical + '#perguntas',
+    mainEntity: faqs[vista].map((p) => ({ '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a } })),
+  });
+}
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo });
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href="/img/selo-p.png" type="image/png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Arsenal da Cerveja" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={SITE + '/og/og-home.jpg'} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#eee4d0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Serif:opsz,wdth,wght@8..144,50..150,400..900&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json" set:html={jsonLd} />
+  </head>
+  <body>
+    <Fragment set:html={header} />
+    <main>
+      <slot />
+      {vista && <Fragment set:html={lojasHtml} />}
+      {faq && <Fragment set:html={faq} />}
+      <Fragment set:html={final} />
+    </main>
+    <Fragment set:html={footerHtml} />
+    <script is:inline src="/js/site.js" defer></script>
+  </body>
+</html>

@@ -50,7 +50,7 @@ Cada item = editar arquivo → commit → push (deploy automático). O build fal
 | 2 | **Instagram** | `src/content/data/site.json` | `instagram` com a URL completa (enquanto tiver PENDENTE, o link não aparece) |
 | 3 | **Google Maps** | `src/content/data/unidades.json` | `mapsUrl` de cada unidade com o link oficial do perfil (hoje os botões usam busca por endereço). Apontar o Google Business Profile de cada loja para `/unidades/<slug>` |
 | 4 | **GA4** | `src/content/data/site.json` | `ga4Id` com o ID real `G-XXXXXXXXXX` (enquanto for `G-PENDENTE`, zero tracking) |
-| 5 | **Domínio** | 3 pontos: `astro.config.mjs` (`site:`), `site.json` (`dominio`) e `public/robots.txt` (linha do sitemap) | Trocar `arsenaldacerveja.com.br` pelo definitivo, se diferente |
+| 5 | **Domínio** | 3 pontos: `astro.config.mjs` (`site:`), `site.json` (`dominio`) e `public/robots.txt` (linha do sitemap) | Trocar `arsenaldacerveja.com` pelo definitivo, se diferente |
 | 6 | **Logo SVG** | `public/midia/logo-horizontal.svg` e `logo-simbolo.svg` + `midias.json` (`existe: true`) | Hoje o header usa wordmark tipográfico; trocar também o `public/favicon.svg` pelo símbolo real |
 | 7 | **Fotos reais** | arquivos em `public/midia/` com os nomes exatos de `midias.json` + marcar `existe: true` | Prioridade mínima: hero fallback, régua completa, 2 fachadas, 1 interior por loja, kit presente, OG |
 | 8 | **OG images** | `public/og/og-home.jpg` (1200×630) | Headline sobre foto escura, conforme direção visual |

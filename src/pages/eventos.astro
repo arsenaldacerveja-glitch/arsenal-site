@@ -1,0 +1,15 @@
+---
+import Site from '../layouts/Site.astro';
+import corpo from '../partials/eventos.html?raw';
+import faq from '../partials/eventos-faq.html?raw';
+---
+
+<Site
+  title="Calendário de eventos de Monte Verde | Arsenal da Cerveja"
+  description="Próximos eventos de Monte Verde com data: Natal nas Montanhas, Pedal nas Montanhas e Pedal Luz. Datas divulgadas pelos organizadores, atualizadas pelo Arsenal da Cerveja."
+  path="/eventos"
+  vista="eventos"
+  faq={faq}
+>
+  <Fragment set:html={corpo} />
+</Site>
