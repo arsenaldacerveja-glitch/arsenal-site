@@ -16,6 +16,9 @@
     if (!ligado) return;
     params = params || {};
     if (window.gtag) window.gtag('event', nome, params);
+    // Conversão do Google Ads: só os eventos que têm rótulo em medicao.json (googleAdsConversoes).
+    var rotulo = cfg.googleAdsConversoes && cfg.googleAdsConversoes[nome];
+    if (window.gtag && rotulo) window.gtag('event', 'conversion', { send_to: rotulo, value: 1.0, currency: 'BRL' });
     // Para o Tag Manager: o mesmo evento como evento de dataLayer, para servir de acionador.
     if (cfg.gtmId) { var ev = { event: nome }; for (var k in params) ev[k] = params[k]; window.dataLayer.push(ev); }
     if (window.fbq) {
