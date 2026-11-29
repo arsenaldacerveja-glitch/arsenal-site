@@ -1,18 +1,19 @@
 <header class="hdr">
   <div class="container hdr__in">
     <a class="marca" href="/"><img src="/img/selo-p.png" alt="Arsenal da Cerveja" width="120" height="120"><b>Arsenal <span>da</span> Cerveja</b></a>
-    <span class="pill"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></span>
-    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="hdr__nav" aria-label="Páginas principais"><a href="/degustacao" data-v="degustacao">Régua</a><a href="/kits" data-v="kits">Kits</a><a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a><a href="/cardapio" data-v="cardapio">Cardápio</a><a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer</a><a href="/nossa-historia" data-v="nossa-historia">Nossa história</a><a href="#lojas" data-rola="#lojas">Lojas</a></nav>
+    <a class="pill" href="#lojas" data-rola="#lojas"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></a>
+    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic-abre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-fecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <nav class="menu" id="menu" aria-label="Páginas do site" hidden>
     <div class="container">
-      <a href="/">Início</a>
-      <a href="/degustacao">Régua de degustação</a>
-      <a href="/kits">Kits e presentes</a>
-      <a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a>
-      <a href="/cardapio">Cardápio de queijos e embutidos</a>
-      <a href="/o-que-fazer-em-monte-verde">O que fazer em Monte Verde</a>
-      <a href="/nossa-historia">Nossa história</a>
+      <a href="/" data-v="inicio" aria-current="page">Início</a>
+      <a href="/degustacao" data-v="degustacao">Régua de degustação</a>
+      <a href="/kits" data-v="kits">Kits e presentes</a>
+      <a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a>
+      <a href="/cardapio" data-v="cardapio">Cardápio de queijos e embutidos</a>
+      <a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer em Monte Verde</a>
+      <a href="/nossa-historia" data-v="nossa-historia">Nossa história</a>
       <a href="#lojas" data-rola="#lojas">Lojas e como chegar</a>
       <div class="menu__horarios">
         <p class="rotulo">Horários das lojas</p>
@@ -23,9 +24,9 @@
             <ul>
               <li class="fechada" data-dias="1 2"><span>Seg e ter</span><b>fechada</b></li>
               <li data-dias="3 4"><span>Qua e qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
           <div class="horario">
@@ -33,9 +34,9 @@
             <p class="horario__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
             <ul>
               <li data-dias="1 2 3 4"><span>Seg a qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
         </div>
@@ -61,13 +62,13 @@
     </div>
     <div class="container hero__conteudo">
       <p class="avaliacao"><span class="estrelas" aria-hidden="true">★★★★★</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener"><b>4,8</b> no Google · mais de 900 avaliações</a></p>
-      <h1><span class="rotulo"><span class="nb">Arsenal da Cerveja ·</span> <span class="nb">loja de cervejas especiais</span></span> A&nbsp;experiência cervejeira de <em>Monte Verde.</em></h1>
+      <h1><span class="rotulo rotulo--partes"><span>Arsenal da Cerveja</span> <span><i aria-hidden="true">·</i> loja de cervejas especiais</span></span> A&nbsp;experiência cervejeira de <em>Monte Verde.</em></h1>
       <p class="hero__prova">Mais de 200 rótulos nacionais e importados e a maior variedade de cervejas mineiras da vila.</p>
       <div class="lojas-status">
         <p class="rotulo">Duas lojas na avenida principal</p>
         <ul>
-          <li><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom · sex até 23h · sáb até meia-noite</small></li>
-          <li><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias · sex até 23h · sáb até meia-noite</small></li>
+          <li><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
+          <li><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
         </ul>
       </div>
       <div class="hero__ctas">
@@ -99,22 +100,27 @@
         <div class="carrossel__pontos" aria-hidden="true"></div>
       </div>
       <div>
+        <ul class="ficha ficha--regua">
+          <li><strong>4</strong><span>chopps à sua escolha</span></li>
+          <li><strong>200&nbsp;ml</strong><span>em cada taça</span></li>
+          <li><strong>R$&nbsp;60</strong><span>a régua inteira</span></li>
+        </ul>
         <button class="cta pulsa" id="btn-degustacao" type="button" aria-expanded="false" aria-controls="painel-degustacao"><span class="pulsa__onda" aria-hidden="true"></span><span class="pulsa__onda pulsa__onda--2" aria-hidden="true"></span><span class="pulsa__brilho" aria-hidden="true"></span><span class="pulsa__txt">Fazer degustação</span><svg class="pulsa__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="painel" id="painel-degustacao" hidden>
           <ul class="specs">
-            <li><strong>6</strong><span>estilos engatados por loja</span></li>
+            <li><strong>6</strong><span>estilos na torneira em cada loja</span></li>
             <li><strong>4</strong><span>você escolhe</span></li>
             <li><strong>200&nbsp;ml</strong><span>em cada taça</span></li>
-            <li><strong>R$&nbsp;60</strong><span>pode dividir no casal</span></li>
+            <li><strong>R$&nbsp;60</strong><span>dá para dividir a dois</span></li>
           </ul>
           <p class="rotulo">Como funciona</p>
           <ol class="passos">
-            <li><span class="passos__num">1</span><div><p class="passos__t">Chegue em uma das lojas</p><p class="passos__x">Sem reserva: a régua é por ordem de chegada.</p></div></li>
-            <li><span class="passos__num">2</span><div><p class="passos__t">Veja os 6 estilos do dia</p><p class="passos__x">Cada loja mantém 6 chopps engatados, que giram conforme a disponibilidade.</p></div></li>
+            <li><span class="passos__num">1</span><div><p class="passos__t">Chegue a uma das lojas</p><p class="passos__x">Galeria Suíça ou Vila Germânica.</p></div></li>
+            <li><span class="passos__num">2</span><div><p class="passos__t">Veja os 6 chopps do dia</p><p class="passos__x">Cada loja mantém 6 estilos na torneira.</p></div></li>
             <li><span class="passos__num">3</span><div><p class="passos__t">Escolha os seus 4</p><p class="passos__x">Sozinho ou com a ajuda da equipe.</p></div></li>
-            <li><span class="passos__num">4</span><div><p class="passos__t">Receba a régua</p><p class="passos__x">4 taças de 200 ml, servidas juntas, prontas para comparar.</p></div></li>
+            <li><span class="passos__num">4</span><div><p class="passos__t">Receba a régua</p><p class="passos__x">4 taças de 200 ml para comparar e brindar.</p></div></li>
           </ol>
-          <p class="regua__nota">Por ordem de chegada, conforme o funcionamento das lojas. Os estilos variam conforme o dia.</p>
+          <p class="regua__nota">Sem reserva: é por ordem de chegada, no horário de cada loja. Os estilos mudam de um dia para o outro.</p>
           <a class="cta" href="#lojas" data-rola="#lojas">Ver as lojas e como chegar</a>
           <a class="painel__link" href="/degustacao">Ver a página completa da régua →</a>
         </div>
@@ -126,7 +132,7 @@
   <section class="section loja-sec" id="a-loja">
     <div class="container">
       <div class="head">
-        <p class="rotulo"><i>02</i> Cervejas especiais desde 2013</p>
+        <p class="rotulo">02 · Cervejas especiais desde 2013</p>
         <h2>A loja de cervejas especiais <em>mais completa</em> de Monte Verde.</h2>
         <p class="sub">Mais de 200 rótulos, das importadas mais famosas às artesanais brasileiras, com taças para cada estilo e uma equipe que ajuda a escolher.</p>
       </div>
@@ -153,7 +159,7 @@
         <li><div class="prat"><img src="/img/m-importadas.jpg" alt="Prateleira com a placa Cervejas Importadas" width="360" height="360" loading="lazy"><div><b>Importadas</b><span>Belgas, alemãs, trapistas e a irlandesa Guinness.</span></div></div></li>
         <li><div class="prat"><img src="/img/m-nacionais.jpg" alt="Prateleiras de cervejas nacionais em garrafa e lata" width="360" height="360" loading="lazy"><div><b>Artesanais brasileiras</b><span>Com a maior variedade de cervejas mineiras da vila.</span></div></div></li>
         <li><a class="prat" href="/cervejas-de-monte-verde"><img src="/img/m-monteverde.jpg" alt="Garrafas da Cervejaria Fritz lado a lado" width="360" height="360" loading="lazy"><div><b>Cervejas de Monte Verde</b><span>Cervejaria Fritz e Cervejaria Monte Verde na mesma prateleira.</span></div><i aria-hidden="true">→</i></a></li>
-        <li><a class="prat" href="/degustacao"><img src="/img/m-chopp.jpg" alt="Dois chopps sendo tirados na torneira" width="360" height="360" loading="lazy"><div><b>Chopp na torneira</b><span>6 estilos engatados em cada loja, para a régua de degustação.</span></div><i aria-hidden="true">→</i></a></li>
+        <li><a class="prat" href="/degustacao"><img src="/img/m-chopp.jpg" alt="Dois chopps sendo tirados na torneira" width="360" height="360" loading="lazy"><div><b>Chopp na torneira</b><span>6 estilos em cada loja, para a régua de degustação.</span></div><i aria-hidden="true">→</i></a></li>
         <li><div class="prat"><img src="/img/m-tacas.jpg" alt="Prateleiras com taças e copos de cerveja" width="360" height="360" loading="lazy"><div><b>Taças e copos</b><span>Um modelo para cada estilo de cerveja.</span></div></div></li>
       </ul>
       <p class="miudo">Rótulos, taças e kits são vendidos somente nas lojas físicas, em Monte Verde.</p>
@@ -172,9 +178,9 @@
       <img class="kit__foto" src="/img/kit-caixa.jpg" alt="Caixa do Kit Arsenal com duas garrafas da Pilsen Arsenal da Cerveja" width="900" height="1200" loading="lazy">
       <div>
         <ul class="kit__itens">
-          <li>2 garrafas de 600 ml da Pilsen Arsenal da Cerveja</li>
-          <li>Pilsen puro malte, feita com lúpulo alemão e malte nacional, 4,5% de álcool</li>
-          <li>Caixa de presente com alça e Monte Verde no rótulo</li>
+          <li>2 garrafas de 600 ml da Pilsen Arsenal da Cerveja, com Monte Verde no rótulo.</li>
+          <li>Pilsen puro malte, feita com lúpulo alemão e malte nacional, com 4,5% de álcool.</li>
+          <li>Caixa de presente com alça, pronta para a mala.</li>
         </ul>
         <p class="kit__monte"><b>Quer outras cervejas?</b> Monte o seu kit na loja, com os rótulos que você escolher.</p>
         <a class="cta" href="/kits">Ver kits e presentes</a>
@@ -205,9 +211,9 @@
   <div class="container">
     
     <div class="head" data-fora="cardapio">
-      <p class="rotulo"><i data-vista="inicio">04</i> Duas lojas</p>
+      <p class="rotulo"><i data-vista="inicio">04 · </i>Duas lojas</p>
       <h2>A 3 minutos a pé uma da outra.</h2>
-      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. A régua existe nas duas.</p>
+      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. Tem régua nas duas.</p>
     </div>
     <div class="lojas">
       <article class="loja">
@@ -226,8 +232,8 @@
           <p class="loja__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
           <h3 class="loja__nome cond">Galeria Suíça</h3>
           <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
-          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Degustação, porções e atendimento consultivo para viver a experiência com calma.</p>
+          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite. Fechada segunda e terça.</p>
+          <p>Régua de degustação, porções e mesas para sentar com calma. A equipe ajuda a escolher.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
         </div>
       </article>
@@ -249,7 +255,7 @@
           <h3 class="loja__nome cond">Vila Germânica</h3>
           <p class="loja__end">Av. Monte Verde, 1057 · Monte Verde, MG</p>
           <p class="loja__horario">Domingo a quinta das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Kits, presentes e uma forte curadoria de cervejas mineiras para levar Monte Verde com você.</p>
+          <p>Kits, presentes e a maior variedade de cervejas mineiras da vila para levar na mala.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
         </div>
       </article>
@@ -261,19 +267,20 @@
 <section class="section linha" data-vista="inicio">
   <div class="container faqw">
     <div class="head">
-      <p class="rotulo"><i>05</i> Perguntas diretas</p>
+      <p class="rotulo">05 · Perguntas diretas</p>
       <h2>Antes de vir.</h2>
     </div>
     <div class="faq">
-      <details><summary>Como funciona a régua de degustação?</summary><p>Em cada loja há 6 estilos de chopp engatados. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Pode dividir no casal.</p></details>
-      <details><summary>Precisa reservar a degustação?</summary><p>Não — a régua é por ordem de chegada, conforme o funcionamento das lojas. É só chegar.</p></details>
-      <details><summary>Qual o horário do Arsenal da Cerveja?</summary><p>A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite.</p></details>
+      <details><summary>Como funciona a régua de degustação?</summary><p>Em cada loja há 6 estilos de chopp na torneira. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Dá para dividir a dois.</p></details>
+      <details><summary>Precisa reservar a degustação?</summary><p>Não. A régua é por ordem de chegada, no horário das lojas. É só chegar.</p></details>
+      <details><summary>Qual o horário do Arsenal da Cerveja?</summary><p>As duas abrem às 10h e fecham às 19h; na sexta, às 23h; no sábado, à meia-noite. A Vila Germânica abre todos os dias. A Galeria Suíça fecha segunda e terça.</p></details>
       <details><summary>Tem venda online?</summary><p>Por enquanto, não. Kits e rótulos são vendidos somente nas lojas físicas, em Monte Verde.</p></details>
-      <details><summary>Qual loja escolher?</summary><p>Galeria Suíça para degustação, porções e experiência com calma; Vila Germânica para kits, presentes e uma forte curadoria de cervejas mineiras. A régua existe nas duas.</p></details>
+      <details><summary>Qual loja escolher?</summary><p>Galeria Suíça para régua, porções e mesas para sentar com calma; Vila Germânica para kits, presentes e a maior variedade de cervejas mineiras da vila. Tem régua nas duas.</p></details>
       <details><summary>Posso levar meu pet?</summary><p>Pode. Aceitamos pets nas duas lojas.</p></details>
-      <details><summary>O kit de R$ 39,90 é vendido online?</summary><p>Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente.</p></details>
+      <details><summary>O kit de R$ 39,90 é vendido online?</summary><p>Não. Como todos os kits, ele é vendido somente nas lojas físicas, em Monte Verde.</p></details>
       <details><summary>Vocês vendem as cervejas da Cervejaria Fritz e da Cervejaria Monte Verde?</summary><p>Sim. Cervejaria Fritz e Cervejaria Monte Verde, duas cervejarias de Monte Verde, estão na prateleira do Arsenal, em garrafa, para levar ou montar um kit.</p></details>
     </div>
+    <p class="faq__zap">Não achou a sua dúvida? <a href="https://wa.me/553538860004" target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
   </div>
 </section>
 
@@ -283,17 +290,15 @@
 
 
 
-
-
-<section class="section linha avaliacoes" id="avaliacoes">
+<section class="section linha avaliacoes" id="avaliacoes" data-fora="degustacao">
   <div class="container">
     <div class="head">
-      <p class="rotulo">Quem já veio</p>
+      <p class="rotulo"><i data-vista="inicio">06 · </i>Quem já veio</p>
       <h2>Nota 4,8 no Google.</h2>
       <p class="sub">Média de mais de 900 avaliações. Algumas delas, nas palavras de quem escreveu.</p>
     </div>
   </div>
-  <div class="esteira" id="esteira-avaliacoes" data-vel="0.024" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
+  <div class="esteira" id="esteira-avaliacoes" data-vel="0.015" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
     <ul class="esteira__trilho">
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Vários rótulos de cerveja do mundo inteiro, atendendo a todos os gostos. Atendimento nota 10. Ótimo lugar para tomar uma.”</blockquote><p class="depo__quem"><b>Erica F.</b> · avaliação no Google</p></li>
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Experimentei a régua de degustação, em que são servidos 4 tipos de chopes(200ml) de sua escolha. Os Queijos Brie e Gorgonzola estavam saborosos.”</blockquote><p class="depo__quem"><b>Alex B.</b> · avaliação no Google</p></li>

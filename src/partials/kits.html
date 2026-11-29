@@ -1,18 +1,19 @@
 <header class="hdr">
   <div class="container hdr__in">
     <a class="marca" href="/"><img src="/img/selo-p.png" alt="Arsenal da Cerveja" width="120" height="120"><b>Arsenal <span>da</span> Cerveja</b></a>
-    <span class="pill"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></span>
-    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="hdr__nav" aria-label="Páginas principais"><a href="/degustacao" data-v="degustacao">Régua</a><a href="/kits" data-v="kits" aria-current="page">Kits</a><a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a><a href="/cardapio" data-v="cardapio">Cardápio</a><a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer</a><a href="/nossa-historia" data-v="nossa-historia">Nossa história</a><a href="#lojas" data-rola="#lojas">Lojas</a></nav>
+    <a class="pill" href="#lojas" data-rola="#lojas"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></a>
+    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic-abre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-fecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <nav class="menu" id="menu" aria-label="Páginas do site" hidden>
     <div class="container">
-      <a href="/">Início</a>
-      <a href="/degustacao">Régua de degustação</a>
-      <a href="/kits">Kits e presentes</a>
-      <a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a>
-      <a href="/cardapio">Cardápio de queijos e embutidos</a>
-      <a href="/o-que-fazer-em-monte-verde">O que fazer em Monte Verde</a>
-      <a href="/nossa-historia">Nossa história</a>
+      <a href="/" data-v="inicio">Início</a>
+      <a href="/degustacao" data-v="degustacao">Régua de degustação</a>
+      <a href="/kits" data-v="kits" aria-current="page">Kits e presentes</a>
+      <a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a>
+      <a href="/cardapio" data-v="cardapio">Cardápio de queijos e embutidos</a>
+      <a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer em Monte Verde</a>
+      <a href="/nossa-historia" data-v="nossa-historia">Nossa história</a>
       <a href="#lojas" data-rola="#lojas">Lojas e como chegar</a>
       <div class="menu__horarios">
         <p class="rotulo">Horários das lojas</p>
@@ -23,9 +24,9 @@
             <ul>
               <li class="fechada" data-dias="1 2"><span>Seg e ter</span><b>fechada</b></li>
               <li data-dias="3 4"><span>Qua e qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
           <div class="horario">
@@ -33,9 +34,9 @@
             <p class="horario__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
             <ul>
               <li data-dias="1 2 3 4"><span>Seg a qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
         </div>
@@ -65,7 +66,7 @@
       <div class="serra hero__serra" style="background:transparent;--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--creme)" opacity="0.55"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
     </div>
     <div class="container hero__conteudo">
-      <h1><span class="rotulo"><span class="nb">Arsenal da Cerveja ·</span> <span class="nb">Monte Verde, MG</span></span> A melhor lembrança de <em>Monte Verde.</em></h1>
+      <h1><span class="rotulo rotulo--partes"><span>Kit de cerveja</span> <span><i aria-hidden="true">·</i> para presentear</span></span> A melhor lembrança de <em>Monte Verde.</em></h1>
       <ul class="ficha ficha--2">
         <li><strong>2</strong><span>Pilsen de 600 ml, puro malte</span></li>
         <li><strong>R$&nbsp;39,90</strong><span>o kit na caixa de presente</span></li>
@@ -74,11 +75,11 @@
       <div class="lojas-status">
         <p class="rotulo">Duas lojas na avenida principal</p>
         <ul>
-          <li><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom · sex até 23h · sáb até meia-noite</small></li>
-          <li><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias · sex até 23h · sáb até meia-noite</small></li>
+          <li><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
+          <li><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
         </ul>
       </div>
-      <div class="hero__ctas"><a class="cta" href="#lojas" data-rola="#lojas">Como chegar</a></div>
+      <div class="hero__ctas"><a class="cta" href="#lojas" data-rola="#lojas">Ver as lojas</a></div>
     </div>
   </section>
 
@@ -89,7 +90,7 @@
         <h2>O que vem na caixa.</h2>
       </div>
       <ul class="fatos">
-        <li>2 garrafas de 600 ml da Pilsen Arsenal da Cerveja.</li>
+        <li>2 garrafas de 600 ml da Pilsen Arsenal da Cerveja, com Monte Verde no rótulo.</li>
         <li>Pilsen puro malte, feita com lúpulo alemão e malte nacional, com 4,5% de álcool.</li>
         <li>Caixa de presente com alça, pronta para a mala.</li>
         <li>R$ 39,90, somente nas lojas físicas, em Monte Verde.</li>
@@ -109,7 +110,7 @@
           <p>Troque as garrafas e escolha entre mais de 200 rótulos nacionais e importados. A equipe ajuda a montar, na hora, na loja.</p>
           <p>Para completar o presente, há taças e copos para cada estilo de cerveja.</p>
           <div class="setas" style="margin-top:14px">
-            <a class="seta" href="/cervejas-de-monte-verde">Levar as cervejas feitas em Monte Verde →</a>
+            <a class="seta" href="/cervejas-de-monte-verde">Ver as cervejas feitas em Monte Verde →</a>
           </div>
         </div>
       </div>
@@ -131,9 +132,9 @@
   <div class="container">
     
     <div class="head" data-fora="cardapio">
-      <p class="rotulo"> Duas lojas</p>
+      <p class="rotulo">Duas lojas</p>
       <h2>A 3 minutos a pé uma da outra.</h2>
-      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. A régua existe nas duas.</p>
+      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. Tem régua nas duas.</p>
     </div>
     <div class="lojas">
       <article class="loja">
@@ -152,8 +153,8 @@
           <p class="loja__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
           <h3 class="loja__nome cond">Galeria Suíça</h3>
           <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
-          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Degustação, porções e atendimento consultivo para viver a experiência com calma.</p>
+          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite. Fechada segunda e terça.</p>
+          <p>Régua de degustação, porções e mesas para sentar com calma. A equipe ajuda a escolher.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
         </div>
       </article>
@@ -175,7 +176,7 @@
           <h3 class="loja__nome cond">Vila Germânica</h3>
           <p class="loja__end">Av. Monte Verde, 1057 · Monte Verde, MG</p>
           <p class="loja__horario">Domingo a quinta das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Kits, presentes e uma forte curadoria de cervejas mineiras para levar Monte Verde com você.</p>
+          <p>Kits, presentes e a maior variedade de cervejas mineiras da vila para levar na mala.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
         </div>
       </article>
@@ -184,8 +185,6 @@
 </section>
 
 <!-- ================= PERGUNTAS (uma lista por página) ================= -->
-
-
 
 
 <section class="section linha" data-vista="kits">
@@ -201,6 +200,7 @@
       <details><summary>Em qual loja compro?</summary><p>Nas duas. A Vila Germânica concentra kits, presentes e taças; a Galeria Suíça fica a 3 minutos a pé.</p></details>
       <details><summary>Vocês vendem taças e copos?</summary><p>Sim, há taças e copos para cada estilo de cerveja.</p></details>
     </div>
+    <p class="faq__zap">Não achou a sua dúvida? <a href="https://wa.me/553538860004" target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
   </div>
 </section>
 
@@ -208,7 +208,7 @@
 
 
 
-<section class="section linha avaliacoes" id="avaliacoes">
+<section class="section linha avaliacoes" id="avaliacoes" data-fora="degustacao">
   <div class="container">
     <div class="head">
       <p class="rotulo">Quem já veio</p>
@@ -216,7 +216,7 @@
       <p class="sub">Média de mais de 900 avaliações. Algumas delas, nas palavras de quem escreveu.</p>
     </div>
   </div>
-  <div class="esteira" id="esteira-avaliacoes" data-vel="0.024" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
+  <div class="esteira" id="esteira-avaliacoes" data-vel="0.015" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
     <ul class="esteira__trilho">
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Vários rótulos de cerveja do mundo inteiro, atendendo a todos os gostos. Atendimento nota 10. Ótimo lugar para tomar uma.”</blockquote><p class="depo__quem"><b>Erica F.</b> · avaliação no Google</p></li>
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Experimentei a régua de degustação, em que são servidos 4 tipos de chopes(200ml) de sua escolha. Os Queijos Brie e Gorgonzola estavam saborosos.”</blockquote><p class="depo__quem"><b>Alex B.</b> · avaliação no Google</p></li>

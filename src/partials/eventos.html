@@ -1,18 +1,19 @@
 <header class="hdr">
   <div class="container hdr__in">
     <a class="marca" href="/"><img src="/img/selo-p.png" alt="Arsenal da Cerveja" width="120" height="120"><b>Arsenal <span>da</span> Cerveja</b></a>
-    <span class="pill"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></span>
-    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="hdr__nav" aria-label="Páginas principais"><a href="/degustacao" data-v="degustacao">Régua</a><a href="/kits" data-v="kits">Kits</a><a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a><a href="/cardapio" data-v="cardapio">Cardápio</a><a href="/o-que-fazer-em-monte-verde" data-v="eventos" aria-current="page">O que fazer</a><a href="/nossa-historia" data-v="nossa-historia">Nossa história</a><a href="#lojas" data-rola="#lojas">Lojas</a></nav>
+    <a class="pill" href="#lojas" data-rola="#lojas"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></a>
+    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic-abre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-fecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <nav class="menu" id="menu" aria-label="Páginas do site" hidden>
     <div class="container">
-      <a href="/">Início</a>
-      <a href="/degustacao">Régua de degustação</a>
-      <a href="/kits">Kits e presentes</a>
-      <a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a>
-      <a href="/cardapio">Cardápio de queijos e embutidos</a>
-      <a href="/o-que-fazer-em-monte-verde">O que fazer em Monte Verde</a>
-      <a href="/nossa-historia">Nossa história</a>
+      <a href="/" data-v="inicio">Início</a>
+      <a href="/degustacao" data-v="degustacao">Régua de degustação</a>
+      <a href="/kits" data-v="kits">Kits e presentes</a>
+      <a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a>
+      <a href="/cardapio" data-v="cardapio">Cardápio de queijos e embutidos</a>
+      <a href="/o-que-fazer-em-monte-verde" data-v="eventos" aria-current="page">O que fazer em Monte Verde</a>
+      <a href="/nossa-historia" data-v="nossa-historia">Nossa história</a>
       <a href="#lojas" data-rola="#lojas">Lojas e como chegar</a>
       <div class="menu__horarios">
         <p class="rotulo">Horários das lojas</p>
@@ -23,9 +24,9 @@
             <ul>
               <li class="fechada" data-dias="1 2"><span>Seg e ter</span><b>fechada</b></li>
               <li data-dias="3 4"><span>Qua e qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
           <div class="horario">
@@ -33,9 +34,9 @@
             <p class="horario__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
             <ul>
               <li data-dias="1 2 3 4"><span>Seg a qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
         </div>
@@ -74,7 +75,7 @@
       <div class="serra hero__serra" style="background:transparent;--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--creme)" opacity="0.55"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
     </div>
     <div class="container hero__conteudo">
-      <h1><span class="rotulo"><span class="nb">Arsenal da Cerveja ·</span> <span class="nb">Monte Verde, MG</span></span> O que fazer em <em>Monte Verde.</em></h1>
+      <h1><span class="rotulo rotulo--partes"><span>Eventos</span> <span><i aria-hidden="true">·</i> trilhas</span> <span><i aria-hidden="true">·</i> passeios</span></span> O que fazer em <em>Monte Verde.</em></h1>
       <p class="hero__prova">O calendário da vila, com os próximos eventos, e o que fazer o ano todo, para você planejar a viagem.</p>
       <p class="independente">O Arsenal da Cerveja não organiza estes eventos. Datas e horários são os divulgados pelos organizadores e podem mudar. Atualizado em 28/11/2026.</p>
     </div>
@@ -87,7 +88,7 @@
         <h2>Próximos eventos.</h2>
       </div>
       <ol class="eventos">
-        <li class="evento" data-ini="2026-11-13" data-fim="2027-01-30"><div class="evento__data"><b>13 nov</b><span>a 30 jan</span></div><div class="evento__corpo"><p class="evento__quando" data-quando>13/11/2026 a 30/01/2027</p><h3 class="cond">Natal nas Montanhas</h3><p>Decoração natalina, Casa do Noel e apresentações gratuitas pela vila. O tema de 2026 é Quatro Estações.</p></div><div class="evento__agenda"><p class="rotulo">Em dezembro, na Avenida Monte Verde</p><ul class="agenda-dia"><li data-dia="2026-12-04"><b>Sex 4/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-05"><b>Sáb 5/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, das 13h30 às 16h30, contação de histórias nas galerias</span></li><li data-dia="2026-12-08"><b>Ter 8/12</b><span>19h · Desfile Trazendo Histórias</span></li><li data-dia="2026-12-11"><b>Sex 11/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-12"><b>Sáb 12/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, contação de histórias nas galerias</span></li><li data-dia="2026-12-18"><b>Sex 18/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-19"><b>Sáb 19/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, contação de histórias nas galerias</span></li><li data-dia="2026-12-23"><b>Qua 23/12</b><span>19h · Desfile Trazendo Histórias</span></li><li data-dia="2026-12-25"><b>Sex 25/12</b><span>19h · Teatro A Origem, em local a definir</span></li></ul><p class="miudo">Casa do Noel, na entrada da vila, em dezembro: sextas e segundas das 16h às 20h, sábados das 11h às 22h e domingos das 10h às 16h.</p></div></li>
+        <li class="evento" data-ini="2026-11-13" data-fim="2027-01-30"><div class="evento__data"><b>13 nov</b><span>a 30 jan</span></div><div class="evento__corpo"><p class="evento__quando" data-quando>13/11/2026 a 30/01/2027</p><h3 class="cond">Natal nas Montanhas</h3><p>Decoração natalina, Casa do Noel e apresentações gratuitas pela vila. O tema de 2026 é Quatro Estações.</p></div><div class="evento__agenda"><p class="rotulo">Em dezembro, na Avenida Monte&nbsp;Verde</p><ul class="agenda-dia"><li data-dia="2026-12-04"><b>Sex 4/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-05"><b>Sáb 5/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, das 13h30 às 16h30, contação de histórias nas galerias</span></li><li data-dia="2026-12-08"><b>Ter 8/12</b><span>19h · Desfile Trazendo Histórias</span></li><li data-dia="2026-12-11"><b>Sex 11/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-12"><b>Sáb 12/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, contação de histórias nas galerias</span></li><li data-dia="2026-12-18"><b>Sex 18/12</b><span>19h30 · Cantata Natalina, itinerante pela avenida</span></li><li data-dia="2026-12-19"><b>Sáb 19/12</b><span>19h · Desfile O Despertar das Luzes. À tarde, contação de histórias nas galerias</span></li><li data-dia="2026-12-23"><b>Qua 23/12</b><span>19h · Desfile Trazendo Histórias</span></li><li data-dia="2026-12-25"><b>Sex 25/12</b><span>19h · Teatro A Origem, em local a definir</span></li></ul><p class="miudo">Casa do Noel, na entrada da vila, em dezembro: sextas e segundas das 16h às 20h, sábados das 11h às 22h e domingos das 10h às 16h.</p></div></li>
         <li class="evento" data-ini="2026-11-29" data-fim="2026-11-29"><div class="evento__data"><b>29 nov</b><span>domingo</span></div><div class="evento__corpo"><p class="evento__quando" data-quando>29/11/2026</p><h3 class="cond">Pedal nas Montanhas</h3><p>Prova de mountain bike na modalidade maratona (XCM).</p></div></li>
         <li class="evento" data-ini="2027-01-08" data-fim="2027-01-08"><div class="evento__data"><b>8 jan</b><span>sexta</span></div><div class="evento__corpo"><p class="evento__quando" data-quando>08/01/2027</p><h3 class="cond">Pedal Luz</h3><p>Passeio noturno de bike.</p></div></li>
       </ol>
@@ -99,8 +100,8 @@
   <section class="section linha" id="o-ano-todo">
     <div class="container">
       <div class="head">
-        <p class="rotulo">O ano todo</p>
-        <h2>O que fazer em Monte Verde.</h2>
+        <p class="rotulo">Roteiro</p>
+        <h2>O ano todo em Monte&nbsp;Verde.</h2>
         <p class="sub">Um roteiro curto para montar o seu dia na vila, com ou sem evento.</p>
       </div>
       <ul class="fazer">
@@ -123,7 +124,7 @@
       </div>
       <div class="atalhos">
         <a class="atalho" href="/degustacao"><b>Régua de degustação.</b><span>4 chopps à sua escolha por R$ 60, sem reserva, nas duas lojas da avenida.</span><i>Ver a régua →</i></a>
-        <a class="atalho" href="/kits"><b>Presente de Monte Verde.</b><span>O Kit Arsenal, com duas Pilsen da casa na caixa de presente, sai por R$ 39,90.</span><i>Ver kits e presentes →</i></a>
+        <a class="atalho" href="/kits"><b>Presente de Monte&nbsp;Verde.</b><span>O Kit Arsenal, com duas Pilsen da casa na caixa de presente, sai por R$ 39,90.</span><i>Ver kits e presentes →</i></a>
       </div>
     </div>
   </section>
@@ -134,9 +135,9 @@
   <div class="container">
     
     <div class="head" data-fora="cardapio">
-      <p class="rotulo"> Duas lojas</p>
+      <p class="rotulo">Duas lojas</p>
       <h2>A 3 minutos a pé uma da outra.</h2>
-      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. A régua existe nas duas.</p>
+      <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. Tem régua nas duas.</p>
     </div>
     <div class="lojas">
       <article class="loja">
@@ -155,8 +156,8 @@
           <p class="loja__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
           <h3 class="loja__nome cond">Galeria Suíça</h3>
           <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
-          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Degustação, porções e atendimento consultivo para viver a experiência com calma.</p>
+          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite. Fechada segunda e terça.</p>
+          <p>Régua de degustação, porções e mesas para sentar com calma. A equipe ajuda a escolher.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
         </div>
       </article>
@@ -178,7 +179,7 @@
           <h3 class="loja__nome cond">Vila Germânica</h3>
           <p class="loja__end">Av. Monte Verde, 1057 · Monte Verde, MG</p>
           <p class="loja__horario">Domingo a quinta das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Kits, presentes e uma forte curadoria de cervejas mineiras para levar Monte Verde com você.</p>
+          <p>Kits, presentes e a maior variedade de cervejas mineiras da vila para levar na mala.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
         </div>
       </article>
@@ -187,8 +188,6 @@
 </section>
 
 <!-- ================= PERGUNTAS (uma lista por página) ================= -->
-
-
 
 
 
@@ -206,13 +205,14 @@
       <details><summary>Quando é o Natal nas Montanhas 2026?</summary><p>De 13 de novembro de 2026 a 30 de janeiro de 2027. As apresentações vão até 25 de dezembro; a decoração fica até o fim de janeiro.</p></details>
       <details><summary>As apresentações de Natal são gratuitas?</summary><p>Sim. A programação do Natal nas Montanhas é gratuita e aberta ao público.</p></details>
       <details><summary>Onde acontecem os desfiles de Natal?</summary><p>Na Avenida Monte Verde, a avenida principal da vila, onde ficam as duas lojas do Arsenal da Cerveja (números 858 e 1057).</p></details>
-      <details><summary>Qual o horário das lojas do Arsenal da Cerveja?</summary><p>A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite. O status de cada loja aparece no topo desta página.</p></details>
+      <details><summary>Qual o horário das lojas do Arsenal da Cerveja?</summary><p>As duas abrem às 10h e fecham às 19h; na sexta, às 23h; no sábado, à meia-noite. A Vila Germânica abre todos os dias. A Galeria Suíça fecha segunda e terça. O status de cada loja aparece no topo desta página.</p></details>
       <details><summary>Quando sai o calendário de eventos de 2027?</summary><p>Ele ainda não foi publicado pelos organizadores. Por enquanto, o primeiro evento de 2027 com data marcada é o Pedal Luz, em 8 de janeiro.</p></details>
     </div>
+    <p class="faq__zap">Não achou a sua dúvida? <a href="https://wa.me/553538860004" target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
   </div>
 </section>
 
-<section class="section linha avaliacoes" id="avaliacoes">
+<section class="section linha avaliacoes" id="avaliacoes" data-fora="degustacao">
   <div class="container">
     <div class="head">
       <p class="rotulo">Quem já veio</p>
@@ -220,7 +220,7 @@
       <p class="sub">Média de mais de 900 avaliações. Algumas delas, nas palavras de quem escreveu.</p>
     </div>
   </div>
-  <div class="esteira" id="esteira-avaliacoes" data-vel="0.024" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
+  <div class="esteira" id="esteira-avaliacoes" data-vel="0.015" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
     <ul class="esteira__trilho">
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Vários rótulos de cerveja do mundo inteiro, atendendo a todos os gostos. Atendimento nota 10. Ótimo lugar para tomar uma.”</blockquote><p class="depo__quem"><b>Erica F.</b> · avaliação no Google</p></li>
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Experimentei a régua de degustação, em que são servidos 4 tipos de chopes(200ml) de sua escolha. Os Queijos Brie e Gorgonzola estavam saborosos.”</blockquote><p class="depo__quem"><b>Alex B.</b> · avaliação no Google</p></li>

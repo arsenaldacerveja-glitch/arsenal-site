@@ -1,18 +1,19 @@
 <header class="hdr">
   <div class="container hdr__in">
     <a class="marca" href="/"><img src="/img/selo-p.png" alt="Arsenal da Cerveja" width="120" height="120"><b>Arsenal <span>da</span> Cerveja</b></a>
-    <span class="pill"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></span>
-    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="hdr__nav" aria-label="Páginas principais"><a href="/degustacao" data-v="degustacao">Régua</a><a href="/kits" data-v="kits">Kits</a><a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a><a href="/cardapio" data-v="cardapio" aria-current="page">Cardápio</a><a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer</a><a href="/nossa-historia" data-v="nossa-historia">Nossa história</a><a href="#lojas" data-rola="#lojas">Lojas</a></nav>
+    <a class="pill" href="#lojas" data-rola="#lojas"><i class="dot" id="dot-geral"></i><span class="pill__l" id="txt-geral">Horários</span><span class="pill__c" id="txt-curto" aria-hidden="true">Horários</span></a>
+    <button class="hdr__btn" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic-abre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-fecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <nav class="menu" id="menu" aria-label="Páginas do site" hidden>
     <div class="container">
-      <a href="/">Início</a>
-      <a href="/degustacao">Régua de degustação</a>
-      <a href="/kits">Kits e presentes</a>
-      <a href="/cervejas-de-monte-verde">Cervejas de Monte Verde</a>
-      <a href="/cardapio">Cardápio de queijos e embutidos</a>
-      <a href="/o-que-fazer-em-monte-verde">O que fazer em Monte Verde</a>
-      <a href="/nossa-historia">Nossa história</a>
+      <a href="/" data-v="inicio">Início</a>
+      <a href="/degustacao" data-v="degustacao">Régua de degustação</a>
+      <a href="/kits" data-v="kits">Kits e presentes</a>
+      <a href="/cervejas-de-monte-verde" data-v="cervejas-de-monte-verde">Cervejas de Monte Verde</a>
+      <a href="/cardapio" data-v="cardapio" aria-current="page">Cardápio de queijos e embutidos</a>
+      <a href="/o-que-fazer-em-monte-verde" data-v="eventos">O que fazer em Monte Verde</a>
+      <a href="/nossa-historia" data-v="nossa-historia">Nossa história</a>
       <a href="#lojas" data-rola="#lojas">Lojas e como chegar</a>
       <div class="menu__horarios">
         <p class="rotulo">Horários das lojas</p>
@@ -23,9 +24,9 @@
             <ul>
               <li class="fechada" data-dias="1 2"><span>Seg e ter</span><b>fechada</b></li>
               <li data-dias="3 4"><span>Qua e qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
           <div class="horario">
@@ -33,9 +34,9 @@
             <p class="horario__status"><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></p>
             <ul>
               <li data-dias="1 2 3 4"><span>Seg a qui</span><b>10h às 19h</b></li>
-              <li data-dias="5"><span>Sexta</span><b>10h às 23h</b></li>
-              <li data-dias="6"><span>Sábado</span><b>10h à meia-noite</b></li>
-              <li data-dias="0"><span>Domingo</span><b>10h às 19h</b></li>
+              <li data-dias="5"><span>Sex</span><b>10h às 23h</b></li>
+              <li data-dias="6"><span>Sáb</span><b>10h à meia-noite</b></li>
+              <li data-dias="0"><span>Dom</span><b>10h às 19h</b></li>
             </ul>
           </div>
         </div>
@@ -71,7 +72,7 @@
       <div class="serra hero__serra" style="background:transparent;--m:var(--creme)" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="var(--creme)" opacity="0.55"><path d="M0,88 C130,86 230,66 360,64 C490,62 570,84 700,88 C820,92 910,70 1030,66 C1160,62 1280,80 1440,76 L1440,120 L0,120 Z"/><use href="#arau" transform="translate(268,70.3) scale(0.48)"/><use href="#arau" transform="translate(306,67.9) scale(0.54)"/><use href="#arau" transform="translate(600,83.3) scale(0.46)"/><use href="#arau" transform="translate(838,84.7) scale(0.52)"/><use href="#arau" transform="translate(872,81.3) scale(0.42)"/><use href="#arau" transform="translate(1142,69.0) scale(0.5)"/><use href="#arau" transform="translate(1180,70.7) scale(0.44)"/></g><g fill="var(--creme)"><use href="#arau" transform="translate(88,100.3) scale(0.74)"/><use href="#arau" transform="translate(150,97.4) scale(1.05)"/><use href="#arau" transform="translate(380,91.2) scale(1.1)"/><use href="#arau" transform="translate(442,92.7) scale(0.74)"/><use href="#arau" transform="translate(504,95.2) scale(0.9)"/><use href="#arau" transform="translate(690,102.2) scale(0.72)"/><use href="#arau" transform="translate(750,102.4) scale(1.05)"/><use href="#arau" transform="translate(930,96.7) scale(0.82)"/><use href="#arau" transform="translate(992,93.9) scale(1.18)"/><use href="#arau" transform="translate(1056,92.0) scale(0.76)"/><use href="#arau" transform="translate(1232,94.9) scale(0.72)"/><use href="#arau" transform="translate(1292,97.6) scale(1.0)"/><use href="#arau" transform="translate(1412,99.3) scale(0.8)"/></g><path d="M0,100 C120,98 230,88 350,88 C470,88 560,97 680,99 C790,101 880,96 990,91 C1100,86 1200,90 1300,95 C1360,98 1410,97 1440,95 L1440,120 L0,120 Z" fill="var(--creme)"/></svg></div>
     </div>
     <div class="container hero__conteudo">
-      <h1><span class="rotulo"><span class="nb">Cardápio de porções ·</span> <span class="nb">Galeria Suíça</span></span> Queijos e embutidos da <em>região.</em></h1>
+      <h1><span class="rotulo rotulo--partes"><span>Cardápio de porções</span> <span><i aria-hidden="true">·</i> Galeria Suíça</span></span> Queijos e embutidos da <em>região.</em></h1>
       <p class="hero__prova">Nosso cardápio é feito com produtos da região. Servimos queijos e embutidos na loja da Galeria Suíça.</p>
       <p class="independente">Aqui estão só as porções. As cervejas ficam na prateleira e nas torneiras, e mudam conforme o dia.</p>
       <div class="hero__ctas"><a class="cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a></div>
@@ -112,7 +113,7 @@
         <div>
           <h3 class="cond">Queijos</h3>
           <ul class="cardapio">
-            <li><span>Brie com geleia de morango</span><b>R$ 45</b></li>
+            <li><span>Brie<small>Com geleia de morango</small></span><b>R$ 45</b></li>
             <li><span>Gouda<small>Com torradas</small></span><b>R$ 45</b></li>
             <li><span>Gorgonzola<small>Com torradas</small></span><b>R$ 45</b></li>
             <li><span>Parmesão<small>Com torradas</small></span><b>R$ 45</b></li>
@@ -165,8 +166,8 @@
           <p class="loja__status"><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></p>
           <h3 class="loja__nome cond">Galeria Suíça</h3>
           <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
-          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
-          <p>Degustação, porções e atendimento consultivo para viver a experiência com calma.</p>
+          <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite. Fechada segunda e terça.</p>
+          <p>Régua de degustação, porções e mesas para sentar com calma. A equipe ajuda a escolher.</p>
           <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
         </div>
       </article>
@@ -184,9 +185,7 @@
 
 
 
-
-
-<section class="section linha avaliacoes" id="avaliacoes">
+<section class="section linha avaliacoes" id="avaliacoes" data-fora="degustacao">
   <div class="container">
     <div class="head">
       <p class="rotulo">Quem já veio</p>
@@ -194,7 +193,7 @@
       <p class="sub">Média de mais de 900 avaliações. Algumas delas, nas palavras de quem escreveu.</p>
     </div>
   </div>
-  <div class="esteira" id="esteira-avaliacoes" data-vel="0.024" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
+  <div class="esteira" id="esteira-avaliacoes" data-vel="0.015" role="region" aria-label="Avaliações de clientes no Google" tabindex="0">
     <ul class="esteira__trilho">
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Vários rótulos de cerveja do mundo inteiro, atendendo a todos os gostos. Atendimento nota 10. Ótimo lugar para tomar uma.”</blockquote><p class="depo__quem"><b>Erica F.</b> · avaliação no Google</p></li>
       <li class="depo"><span class="estrelas" role="img" aria-label="5 estrelas">★★★★★</span><blockquote>“Experimentei a régua de degustação, em que são servidos 4 tipos de chopes(200ml) de sua escolha. Os Queijos Brie e Gorgonzola estavam saborosos.”</blockquote><p class="depo__quem"><b>Alex B.</b> · avaliação no Google</p></li>

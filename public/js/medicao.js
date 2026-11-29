@@ -66,13 +66,14 @@
   if (escolha === 'sim') { liga(); return; }
   if (escolha === 'nao') return;
 
-  // Aviso de cookies: aparece uma vez, acima da barra de atalhos.
+  // Aviso de cookies: aparece uma vez, numa faixa de uma linha no lugar da barra de atalhos, até a pessoa responder.
+  // (Antes era um cartão acima da barra: na primeira visita cobria o título e o preço das páginas de anúncio.)
   var st = document.createElement('style');
-  st.textContent = '.avc{position:fixed;left:12px;right:12px;bottom:76px;z-index:60;max-width:520px;margin-inline:auto;background:#f8f2e4;color:#14291f;border:1px solid rgba(20,41,31,.16);border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px rgba(20,41,31,.22);font:400 .9375rem/1.4 "Source Sans 3",system-ui,sans-serif}.avc p{margin:0 0 10px}.avc a{color:#16302a;text-decoration:underline}.avc div{display:flex;gap:8px}.avc button{flex:1;min-height:44px;border-radius:999px;font:600 .9375rem/1 inherit;cursor:pointer;border:1px solid #1d3b2f;background:transparent;color:#1d3b2f}.avc button[data-ok]{background:#1d3b2f;color:#f8f2e4}';
+  st.textContent = '.avc{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:10px 14px;background:#f8f2e4;color:#14291f;border-top:1px solid rgba(20,41,31,.16);box-shadow:0 -4px 24px rgba(20,41,31,.14);font:400 .8125rem/1.3 "Source Sans 3",system-ui,sans-serif}.avc p{margin:0;flex:1 1 auto;min-width:0}.avc a{color:#16302a;text-decoration:underline}.avc div{display:flex;gap:6px;flex:0 0 auto}.avc button{min-height:44px;padding:0 14px;border-radius:999px;font:600 .9375rem/1 "Source Sans 3",system-ui,sans-serif;cursor:pointer;border:1px solid #1d3b2f;background:transparent;color:#1d3b2f}.avc button[data-ok]{background:#1d3b2f;color:#f8f2e4}@media (min-width:900px){.avc{gap:20px;font-size:.9375rem}.avc p{flex:0 1 auto}.avc button{padding:0 22px}}';
   document.head.appendChild(st);
   var d = document.createElement('div');
   d.className = 'avc'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Aviso de cookies');
-  d.innerHTML = '<p>Podemos usar cookies para melhorar o site e os nossos anúncios? É só um toque.' + (cfg.politicaUrl ? ' <a href="' + cfg.politicaUrl + '">Política de privacidade</a>' : '') + '</p><div><button type="button">Recusar</button><button type="button" data-ok>Aceitar</button></div>';
+  d.innerHTML = '<p>Podemos usar cookies para melhorar o site e os anúncios?' + (cfg.politicaUrl ? ' <a href="' + cfg.politicaUrl + '">Política de privacidade</a>' : '') + '</p><div><button type="button">Recusar</button><button type="button" data-ok>Aceitar</button></div>';
   d.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var ok = b.hasAttribute('data-ok'); grava(ok ? 'sim' : 'nao'); d.remove(); if (ok) liga();

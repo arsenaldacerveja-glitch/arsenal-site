@@ -2,15 +2,15 @@
   "inicio": [
     {
       "q": "Como funciona a régua de degustação?",
-      "a": "Em cada loja há 6 estilos de chopp engatados. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Pode dividir no casal."
+      "a": "Em cada loja há 6 estilos de chopp na torneira. Você escolhe 4 e recebe a régua com 4 taças de 200 ml, por R$ 60. Dá para dividir a dois."
     },
     {
       "q": "Precisa reservar a degustação?",
-      "a": "Não — a régua é por ordem de chegada, conforme o funcionamento das lojas. É só chegar."
+      "a": "Não. A régua é por ordem de chegada, no horário das lojas. É só chegar."
     },
     {
       "q": "Qual o horário do Arsenal da Cerveja?",
-      "a": "A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite."
+      "a": "As duas abrem às 10h e fecham às 19h; na sexta, às 23h; no sábado, à meia-noite. A Vila Germânica abre todos os dias. A Galeria Suíça fecha segunda e terça."
     },
     {
       "q": "Tem venda online?",
@@ -18,7 +18,7 @@
     },
     {
       "q": "Qual loja escolher?",
-      "a": "Galeria Suíça para degustação, porções e experiência com calma; Vila Germânica para kits, presentes e uma forte curadoria de cervejas mineiras. A régua existe nas duas."
+      "a": "Galeria Suíça para régua, porções e mesas para sentar com calma; Vila Germânica para kits, presentes e a maior variedade de cervejas mineiras da vila. Tem régua nas duas."
     },
     {
       "q": "Posso levar meu pet?",
@@ -26,7 +26,7 @@
     },
     {
       "q": "O kit de R$ 39,90 é vendido online?",
-      "a": "Não — como todos os kits, ele é vendido somente nas lojas físicas. São duas garrafas de 600 ml da Pilsen Arsenal da Cerveja na caixa de presente."
+      "a": "Não. Como todos os kits, ele é vendido somente nas lojas físicas, em Monte Verde."
     },
     {
       "q": "Vocês vendem as cervejas da Cervejaria Fritz e da Cervejaria Monte Verde?",
@@ -36,7 +36,7 @@
   "degustacao": [
     {
       "q": "Quanto custa a régua de degustação?",
-      "a": "R$ 60. São 4 taças de 200 ml, 800 ml no total, e dá para dividir no casal."
+      "a": "R$ 60. São 4 taças de 200 ml, 800 ml no total, e dá para dividir a dois."
     },
     {
       "q": "Precisa reservar?",
@@ -44,7 +44,7 @@
     },
     {
       "q": "Quais chopps entram na régua?",
-      "a": "Cada loja mantém 6 estilos engatados, que mudam conforme o dia. Você escolhe 4, sozinho ou com a ajuda da equipe."
+      "a": "Cada loja mantém 6 estilos na torneira, que mudam conforme o dia. Você escolhe 4, sozinho ou com a ajuda da equipe."
     },
     {
       "q": "Em qual loja faço a degustação?",
@@ -88,7 +88,7 @@
     },
     {
       "q": "Onde comprar a cerveja da Cervejaria Monte Verde?",
-      "a": "No Arsenal da Cerveja, nas lojas da Avenida Monte Verde, 858 e 1057, no horário das lojas, inclusive à noite e no fim de semana."
+      "a": "No Arsenal da Cerveja, nas lojas da Avenida Monte Verde, 858 e 1057, no horário das lojas, inclusive sexta e sábado à noite."
     },
     {
       "q": "Onde comprar as cervejas da Cervejaria Fritz em Monte Verde?",
@@ -119,7 +119,7 @@
     },
     {
       "q": "Qual o horário das lojas do Arsenal da Cerveja?",
-      "a": "A Vila Germânica abre todos os dias a partir das 10h; a Galeria Suíça, de quarta a domingo. Nas duas, sexta vai até 23h e sábado até meia-noite. O status de cada loja aparece no topo desta página."
+      "a": "As duas abrem às 10h e fecham às 19h; na sexta, às 23h; no sábado, à meia-noite. A Vila Germânica abre todos os dias. A Galeria Suíça fecha segunda e terça. O status de cada loja aparece no topo desta página."
     },
     {
       "q": "Quando sai o calendário de eventos de 2027?",
