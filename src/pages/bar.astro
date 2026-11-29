@@ -1,0 +1,106 @@
+---
+/**
+ * Página de destino da campanha de pesquisa (grupo "Bar"): a loja da Galeria Suíça como bar de
+ * cervejas especiais. Não vem da prévia: o cabeçalho, o bloco das lojas e o rodapé são
+ * reaproveitados de src/partials/degustacao.html na hora do build, então acompanham a prévia
+ * quando ela é portada de novo. Só o miolo abaixo é escrito à mão.
+ */
+import Site from '../layouts/Site.astro';
+import base from '../partials/degustacao.html?raw';
+
+function pedaco(re: RegExp, nome: string): string {
+  const m = base.match(re);
+  if (!m) throw new Error('bar.astro: não achei "' + nome + '" em partials/degustacao.html');
+  return m[0];
+}
+const iMain = base.indexOf('<main>');
+const iLojas = base.indexOf('<section class="section linha" id="lojas">');
+if (iMain < 0 || iLojas < 0) throw new Error('bar.astro: estrutura de partials/degustacao.html mudou');
+const topo = base.slice(0, iMain + '<main>'.length);
+const fim = base.slice(iLojas);
+const serraCapa = pedaco(/<div class="serra hero__serra"[\s\S]*?<\/svg><\/div>/, 'serra da capa');
+const serraVerde = pedaco(/<div class="serra" style="background:var\(--creme\);--m:var\(--verde\)"[\s\S]*?<\/svg><\/div>/, 'serra verde');
+const serraCreme = pedaco(/<div class="serra" style="background:var\(--verde\);--m:var\(--creme\)"[\s\S]*?<\/svg><\/div>/, 'serra creme');
+const rota = pedaco(/https:\/\/www\.google\.com\/maps\/dir\/[^"]*858[^"]*/, 'rota da Galeria Suíça');
+
+const miolo = `
+<div data-vista="bar">
+  <section class="hero hero--oferta">
+    <div class="hero__midia">
+      <div class="carrossel carrossel--capa" id="fotos-bar" data-tempo="3500" role="region" aria-roledescription="carrossel" aria-label="Fotos do bar do Arsenal da Cerveja na Galeria Suíça" tabindex="0">
+        <div class="carrossel__trilho">
+          <img src="/img/r3.jpg" alt="Casal com a régua de degustação na mesa da calçada da Galeria Suíça" width="1000" height="833" fetchpriority="high">
+          <img src="/img/r1.jpg" alt="Régua de degustação com quatro taças de chopp servida na loja" loading="lazy" width="1000" height="833">
+          <img src="/img/r2.jpg" alt="Quatro taças de chopp de cores diferentes na régua" loading="lazy" width="1000" height="833">
+        </div>
+        <button class="carrossel__seta carrossel__seta--ant" type="button" aria-label="Foto anterior">‹</button>
+        <button class="carrossel__seta carrossel__seta--prox" type="button" aria-label="Próxima foto">›</button>
+        <div class="carrossel__pontos" aria-hidden="true"></div>
+      </div>
+      ${serraCapa}
+    </div>
+    <div class="container hero__conteudo">
+      <h1><span class="rotulo rotulo--partes"><span>Galeria Suíça</span> <span><i aria-hidden="true">·</i> perto do lago</span></span> Bar de cervejas especiais em <em>Monte Verde.</em></h1>
+      <ul class="ficha">
+        <li><strong>6</strong><span>chopps na torneira</span></li>
+        <li><strong>200+</strong><span>rótulos para escolher</span></li>
+        <li><strong>R$&nbsp;60</strong><span>a régua de degustação</span></li>
+      </ul>
+      <p class="hero__prova">Mesas dentro e na calçada, queijos e embutidos da região. Sem reserva, e o seu pet entra junto.</p>
+      <div class="hero__ctas"><a class="cta pulsa" href="${rota}" target="_blank" rel="noopener"><span class="pulsa__onda" aria-hidden="true"></span><span class="pulsa__onda pulsa__onda--2" aria-hidden="true"></span><span class="pulsa__brilho" aria-hidden="true"></span><span class="pulsa__txt">Como chegar</span></a></div>
+      <ul class="status-linha">
+        <li><i class="dot" data-loja="gs"></i><b>Galeria Suíça</b><span data-loja-txt="gs"></span></li>
+      </ul>
+    </div>
+  </section>
+
+  ${serraVerde}
+
+  <section class="regua como">
+    <div class="container">
+      <div>
+        <p class="rotulo">O que tem no bar</p>
+        <h2>Chopp, régua e <em>mesa para ficar.</em></h2>
+      </div>
+      <ol class="passos">
+        <li><span class="passos__num">1</span><div><p class="passos__t">Chopp artesanal na torneira</p><p class="passos__x">6 estilos, que mudam conforme o dia.</p></div></li>
+        <li><span class="passos__num">2</span><div><p class="passos__t">Régua de degustação</p><p class="passos__x">4 taças de 200 ml à sua escolha por R$ 60. Dá para dividir a dois.</p></div></li>
+        <li><span class="passos__num">3</span><div><p class="passos__t">Queijos e embutidos</p><p class="passos__x">Da região, para acompanhar a cerveja.</p></div></li>
+        <li><span class="passos__num">4</span><div><p class="passos__t">Mais de 200 rótulos</p><p class="passos__x">Cervejas especiais nacionais e importadas, para beber no bar ou levar.</p></div></li>
+      </ol>
+    </div>
+  </section>
+  ${serraCreme}
+
+  <section class="section linha">
+    <div class="container faqw">
+      <div class="head">
+        <p class="rotulo">Antes de vir</p>
+        <h2>Onde beber em Monte Verde.</h2>
+        <p class="sub">Um barzinho de chopp e cerveja artesanal no centro da vila, para um programa a dois ou com amigos, de dia, à noite ou quando chove.</p>
+      </div>
+      <div class="faq">
+        <details><summary>Onde fica o bar?</summary><p>Na Galeria Suíça, Av. Monte Verde, 858, loja 4, no meio da avenida principal e perto do lago.</p></details>
+        <details><summary>Até que horas fica aberto?</summary><p>Sexta até 23h e sábado até meia-noite. Quarta, quinta e domingo das 10h às 19h. Segunda e terça a Galeria Suíça fecha; nesses dias a loja da Vila Germânica, a 3 minutos a pé, abre das 10h às 19h.</p></details>
+        <details><summary>Tem lugar para sentar?</summary><p>Tem. São cerca de 30 lugares, com mesas dentro e na calçada.</p></details>
+        <details><summary>Precisa reservar?</summary><p>Não. É por ordem de chegada, é só chegar.</p></details>
+        <details><summary>Tem comida?</summary><p>Queijos e embutidos da região para acompanhar. Não é restaurante: o programa aqui é a cerveja. <a href="/cardapio">Veja o cardápio</a>.</p></details>
+        <details><summary>É choperia ou loja?</summary><p>As duas coisas. Você senta, pede um chopp ou a <a href="/degustacao">régua de degustação</a> e, se gostar, leva as garrafas para casa.</p></details>
+        <details><summary>Posso levar meu pet?</summary><p>Pode. Aceitamos pets.</p></details>
+      </div>
+      <p class="faq__zap">Não achou a sua dúvida? <a href="https://wa.me/553538860004" target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
+    </div>
+  </section>
+</div>
+
+`;
+const corpo = topo + miolo + fim;
+---
+
+<Site
+  title="Bar de cervejas especiais em Monte Verde | Arsenal da Cerveja"
+  description="Bar e choperia na Galeria Suíça, no centro de Monte Verde: 6 chopps na torneira, régua de degustação por R$ 60, queijos e embutidos da região. Aberto sexta e sábado à noite."
+  path="/bar"
+  ogImage="/og/og-degustacao.jpg"
+  corpo={corpo}
+/>

@@ -9,7 +9,7 @@
   function grava(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }
 
   // Página -> nome do conteúdo, para o ViewContent.
-  var PAGINAS = { '/degustacao': 'Régua de degustação', '/kits': 'Kits e presentes', '/cardapio': 'Cardápio', '/cervejas-de-monte-verde': 'Cervejas de Monte Verde', '/o-que-fazer-em-monte-verde': 'O que fazer em Monte Verde' };
+  var PAGINAS = { '/bar': 'Bar na Galeria Suíça', '/degustacao': 'Régua de degustação', '/kits': 'Kits e presentes', '/cardapio': 'Cardápio', '/cervejas-de-monte-verde': 'Cervejas de Monte Verde', '/o-que-fazer-em-monte-verde': 'O que fazer em Monte Verde' };
   var caminho = location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 
   function evento(nome, meta, params) {
