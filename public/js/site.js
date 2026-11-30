@@ -24,6 +24,10 @@ for (const id of ['gs','vg']){
   document.querySelectorAll('[data-loja-txt="'+id+'"]').forEach(el => el.textContent = s.t);
 }
 document.getElementById('dot-geral').dataset.e = abertas ? 'aberto' : 'fechado';
+// Loja aberta primeiro nas listas marcadas com data-ordena (empate: Galeria Suíça primeiro).
+{ const peso = id => (est[id].e === 'aberto' ? 0 : 1);
+  const ordem = ['gs','vg'].sort((a,b) => peso(a) - peso(b) || est[a].dias - est[b].dias || est[a].hora - est[b].hora);
+  document.querySelectorAll('[data-ordena]').forEach(box => ordem.forEach(id => { const el = box.querySelector(':scope > [data-ordem="'+id+'"]'); if (el) box.appendChild(el); })); }
 const prox = [est.gs, est.vg].sort((a,b) => a.dias - b.dias || a.hora - b.hora)[0];
 document.getElementById('txt-geral').textContent = abertas === 2 ? '2 lojas abertas' : abertas === 1 ? '1 loja aberta' : prox.t;
 document.getElementById('txt-curto').textContent = abertas === 2 ? 'Aberto agora' : abertas === 1 ? '1 loja aberta' : (prox.c || prox.t);

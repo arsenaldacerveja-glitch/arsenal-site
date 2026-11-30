@@ -66,9 +66,9 @@
       <p class="hero__prova">Mais de 200 rótulos nacionais e importados e a maior variedade de cervejas mineiras da vila.</p>
       <div class="lojas-status">
         <p class="rotulo">Duas lojas na avenida principal</p>
-        <ul>
-          <li><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
-          <li><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
+        <ul data-ordena>
+          <li data-ordem="gs"><b>Galeria Suíça</b><span><i class="dot" data-loja="gs"></i><span data-loja-txt="gs"></span></span><small>Qua a dom, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
+          <li data-ordem="vg"><b>Vila Germânica</b><span><i class="dot" data-loja="vg"></i><span data-loja-txt="vg"></span></span><small>Todos os dias, das 10h às 19h · sex até 23h · sáb até meia-noite</small></li>
         </ul>
       </div>
       <div class="hero__ctas">
@@ -210,8 +210,8 @@
       <h2>A 3 minutos a pé uma da outra.</h2>
       <p class="sub">Galeria Suíça para sentar e provar com calma. Vila Germânica para kits e presentes. Tem régua nas duas.</p>
     </div>
-    <div class="lojas">
-      <article class="loja">
+    <div class="lojas" data-ordena>
+      <article class="loja" data-ordem="gs">
         <div class="carrossel carrossel--loja" id="fotos-gs" data-tempo="4200" role="region" aria-roledescription="carrossel" aria-label="Fotos da loja Galeria Suíça" tabindex="0">
         <div class="carrossel__trilho">
           <img src="/img/gs.jpg" alt="Casal com a régua de degustação na mesa da calçada da Galeria Suíça" loading="lazy" width="900" height="600">
@@ -229,10 +229,10 @@
           <p class="loja__end">Av. Monte Verde, 858 · loja 4 · Monte Verde, MG</p>
           <p class="loja__horario">Quarta, quinta e domingo das 10h às 19h. Sexta até 23h. Sábado até meia-noite. Fechada segunda e terça.</p>
           <p>Régua de degustação, porções e mesas para sentar com calma. A equipe ajuda a escolher.</p>
-          <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
+          <div class="loja__acoes"><a class="cta cta--contorno" data-rota="gs" href="https://www.google.com/maps/dir/?api=1&amp;destination=Arsenal%20da%20Cerveja%2C%20Av.%20Monte%20Verde%2C%20858%2C%20Monte%20Verde%20MG&amp;destination_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Como chegar</a><a class="cta cta--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=Arsenal%20da%20Cerveja%20Monte%20Verde&amp;query_place_id=ChIJif_C9BUQzJQRNUHP3R2sDUU" target="_blank" rel="noopener">Ver no Google</a></div>
         </div>
       </article>
-      <article class="loja" data-fora="cardapio">
+      <article class="loja" data-ordem="vg" data-fora="cardapio">
         <div class="carrossel carrossel--loja" id="fotos-vg" data-tempo="4700" role="region" aria-roledescription="carrossel" aria-label="Fotos da loja Vila Germânica" tabindex="0">
         <div class="carrossel__trilho">
           <img src="/img/vg-1.jpg" alt="Fachada do Arsenal da Cerveja na Vila Germânica, à noite" loading="lazy" width="900" height="600">
@@ -251,7 +251,7 @@
           <p class="loja__end">Av. Monte Verde, 1057 · Monte Verde, MG</p>
           <p class="loja__horario">Domingo a quinta das 10h às 19h. Sexta até 23h. Sábado até meia-noite.</p>
           <p>Kits, presentes e a maior variedade de cervejas mineiras da vila para levar na mala.</p>
-          <div class="loja__acoes"><a class="cta cta--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
+          <div class="loja__acoes"><a class="cta cta--contorno" data-rota="vg" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Monte%20Verde%2C%201057%2C%20Monte%20Verde%2C%20Camanducaia%20-%20MG" target="_blank" rel="noopener">Como chegar</a></div>
         </div>
       </article>
     </div>
