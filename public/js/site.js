@@ -45,6 +45,20 @@ btnMenu.addEventListener('click', () => {
 menu.addEventListener('click', e => { if (e.target.closest('a')) fechaMenu(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fechaMenu(); });
 
+// Fotos: começa a baixar uma tela e meia antes de chegar (o lazy do Safari espera demais).
+(function () {
+  var fotos = document.querySelectorAll('img[loading="lazy"]');
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var img = e.target; img.loading = 'eager'; io.unobserve(img);
+      var trilho = img.closest('.carrossel__trilho, .esteira');
+      if (trilho) trilho.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; io.unobserve(i); });
+    });
+  }, { rootMargin: '150% 0px 150% 0px' });
+  fotos.forEach(function (i) { io.observe(i); });
+})();
 // Links que só rolam a página (não mudam de página).
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-rola]'); if (!a) return;
